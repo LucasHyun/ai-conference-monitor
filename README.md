@@ -1,4 +1,4 @@
-# AI Conference Deadline Monitor v1.2 📅
+# AI Conference Deadline Monitor v1.3 📅
 
 A beautiful, desktop-native dashboard to track upcoming Artificial Intelligence conference deadlines (CVPR, NeurIPS, ICML, AAAI, etc.).  
 Features a minimal "Academic" aesthetic, real-time search, and persistent favorites.
@@ -41,10 +41,14 @@ Features a minimal "Academic" aesthetic, real-time search, and persistent favori
 
 ### Running the App
 
-Simply use the provided helper script:
-
+**Full Monitor Mode** (default):
 ```bash
 ./start_monitor.sh
+```
+
+**Widget Mode** (compact, minimal UI):
+```bash
+./start_widget.sh
 ```
 
 Or run manually:
@@ -105,10 +109,14 @@ AI 학회 마감일(CVPR, NeurIPS, ICML 등)을 실시간으로 확인하고 관
 
 ### 실행 방법
 
-간편 실행 스크립트를 사용하세요:
-
+**전체 모니터 모드** (기본):
 ```bash
 ./start_monitor.sh
+```
+
+**위젯 모드** (컴팩트한 미니멀 UI):
+```bash
+./start_widget.sh
 ```
 
 또는 수동으로 실행할 수 있습니다:
@@ -142,3 +150,10 @@ This project is open source and available under the [MIT License](LICENSE).
 ### v1.2
 - **Acceptance Rates**: Now displays the last 3 years of acceptance rates (2023-2025) for major conferences directly on the dashboard cards.
 - **Data Enrichment**: Improved data scraping to include acceptance statistics from multiple sources.
+
+### v1.3
+- **Widget Mode**: New compact widget mode (`start_widget.sh`) for minimal desktop display.
+- **Enhanced UI/UX**: Improved spacing, visual hierarchy, and color scheme for better readability.
+- **Better Deadline Display**: Clearer time formatting and countdown display.
+- **Responsive Design**: Improved layout and responsive design across different screen sizes.
+- **Visual Polish**: Enhanced conference information cards with better aesthetics.
