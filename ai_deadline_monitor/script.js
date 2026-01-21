@@ -4,6 +4,74 @@
 let favorites = JSON.parse(localStorage.getItem('conference_favorites')) || [];
 let searchQuery = '';
 
+// Dynamic Font Size Scaling for Widget Mode
+function setupDynamicFontSize() {
+    const container = document.querySelector('.container');
+    if (!container) return;
+
+    // Base reference: 400px width = 16px base font
+    const BASE_WIDTH = 400;
+    const BASE_FONT_SIZE = 16;
+    const MIN_FONT_SIZE = 10;
+    const MAX_FONT_SIZE = 24;
+    const THRESHOLD = 0.5; // Only update if change is > 0.5px
+    
+    let currentFontSize = BASE_FONT_SIZE;
+    let debounceTimer = null;
+    let lastWidth = 0;
+    let lastHeight = 0;
+
+    function updateFontSize() {
+        const containerWidth = container.offsetWidth;
+        const containerHeight = container.offsetHeight;
+        
+        // Skip if size hasn't changed significantly (prevents feedback loop)
+        if (Math.abs(containerWidth - lastWidth) < 5 && Math.abs(containerHeight - lastHeight) < 5) {
+            return;
+        }
+        lastWidth = containerWidth;
+        lastHeight = containerHeight;
+        
+        // Calculate scale based on smaller dimension for better fit
+        const widthScale = containerWidth / BASE_WIDTH;
+        const heightScale = containerHeight / 600; // base height reference
+        const scale = Math.min(widthScale, heightScale);
+        
+        // Calculate new font size with limits
+        let newFontSize = BASE_FONT_SIZE * scale;
+        newFontSize = Math.max(MIN_FONT_SIZE, Math.min(MAX_FONT_SIZE, newFontSize));
+        
+        // Only apply if change exceeds threshold (prevents jitter)
+        if (Math.abs(newFontSize - currentFontSize) > THRESHOLD) {
+            currentFontSize = newFontSize;
+            document.documentElement.style.fontSize = `${newFontSize.toFixed(1)}px`;
+        }
+    }
+
+    // Debounced update function
+    function debouncedUpdate() {
+        if (debounceTimer) {
+            cancelAnimationFrame(debounceTimer);
+        }
+        debounceTimer = requestAnimationFrame(() => {
+            updateFontSize();
+            debounceTimer = null;
+        });
+    }
+
+    // Use ResizeObserver for efficient size tracking
+    const resizeObserver = new ResizeObserver((entries) => {
+        debouncedUpdate();
+    });
+
+    resizeObserver.observe(container);
+    
+    // Initial update
+    lastWidth = container.offsetWidth;
+    lastHeight = container.offsetHeight;
+    updateFontSize();
+}
+
 // Setup Event Listeners
 document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('search-input');
@@ -13,6 +81,9 @@ document.addEventListener('DOMContentLoaded', () => {
             updateMonitor();
         });
     }
+    
+    // Initialize dynamic font sizing
+    setupDynamicFontSize();
 });
 
 function toggleFavorite(confName) {

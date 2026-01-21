@@ -13,3 +13,6 @@ nohup python app.py > monitor.log 2>&1 &
 echo "Success! The app is running."
 echo "You can safely close this terminal window now."
 echo "Logs are being saved to: $(pwd)/monitor.log"
+
+# To run in Widget Mode:
+# ./venv/bin/python app.py --widget
