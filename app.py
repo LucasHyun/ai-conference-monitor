@@ -34,7 +34,7 @@ class DraggableWindow(QMainWindow):
         self.resizeEdge = None
         
         # Window Setup
-        title = "AI Conference Deadline Monitor v1.2"
+        title = "AI Conference Deadline Monitor v1.3"
         if self.widget_mode:
             title += " (Widget Mode)"
         self.setWindowTitle(title)
