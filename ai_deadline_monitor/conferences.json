@@ -1,0 +1,2770 @@
+[
+    {
+        "name": "WACV 2025",
+        "type": "submission",
+        "deadline": "2024-07-15T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WSDM 2025",
+        "type": "abstract",
+        "deadline": "2024-08-07T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Hannover, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2025",
+        "type": "abstract",
+        "deadline": "2024-08-07T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Philadelphia, Pennsylvania",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "WSDM 2025",
+        "type": "paper",
+        "deadline": "2024-08-14T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Hannover, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2025",
+        "type": "paper",
+        "deadline": "2024-08-15T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Philadelphia, Pennsylvania",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "CHI 2025",
+        "type": "abstract",
+        "deadline": "2024-09-05T23:59:59Z",
+        "desc": "CHI",
+        "location": "Yokohama, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "CHI 2025",
+        "type": "paper",
+        "deadline": "2024-09-12T23:59:59Z",
+        "desc": "CHI",
+        "location": "Yokohama, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "COLING 2025",
+        "type": "submission",
+        "deadline": "2024-09-16T23:59:59Z",
+        "desc": "COLING",
+        "location": "Abu Dhabi, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "ICLR 2025",
+        "type": "abstract",
+        "deadline": "2024-09-27T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Singapore, Singapore",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "ICLR 2025",
+        "type": "submission",
+        "deadline": "2024-10-01T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Singapore, Singapore",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "ECIR 2025",
+        "type": "abstract",
+        "deadline": "2024-10-02T23:59:59Z",
+        "desc": "ECIR",
+        "location": "Lucca, Tuscany",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2025",
+        "type": "abstract",
+        "deadline": "2024-10-03T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Mai Khao, Thailand",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "AAMAS 2025",
+        "type": "abstract",
+        "deadline": "2024-10-09T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Detroit, United States",
+        "landmark": ""
+    },
+    {
+        "name": "ECIR 2025",
+        "type": "paper",
+        "deadline": "2024-10-09T23:59:59Z",
+        "desc": "ECIR",
+        "location": "Lucca, Tuscany",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2025",
+        "type": "paper",
+        "deadline": "2024-10-10T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Mai Khao, Thailand",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "AAMAS 2025",
+        "type": "paper",
+        "deadline": "2024-10-16T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Detroit, United States",
+        "landmark": ""
+    },
+    {
+        "name": "ESANN 2025",
+        "type": "paper",
+        "deadline": "2024-11-20T00:00:00Z",
+        "desc": "ESANN",
+        "location": "Bruges, Belgium",
+        "landmark": ""
+    },
+    {
+        "name": "CPAL 2025",
+        "type": "submission",
+        "deadline": "2024-11-25T23:59:59Z",
+        "desc": "CPAL",
+        "location": "Stanford, USA",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2025",
+        "type": "notification",
+        "deadline": "2024-12-09T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Philadelphia, Pennsylvania",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "AAAI 2025",
+        "type": "camera_ready",
+        "deadline": "2024-12-19T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Philadelphia, Pennsylvania",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "SIGGRAPH 2025",
+        "type": "submission",
+        "deadline": "2025-01-16T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IJCAI 2025",
+        "type": "abstract",
+        "deadline": "2025-01-16T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Montreal, Canada",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "RSS 2025",
+        "type": "abstract",
+        "deadline": "2025-01-17T23:59:59Z",
+        "desc": "RSS",
+        "location": "Los Angeles, USA",
+        "landmark": ""
+    },
+    {
+        "name": "SIGGRAPH 2025",
+        "type": "paper",
+        "deadline": "2025-01-23T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ICML 2025",
+        "type": "abstract",
+        "deadline": "2025-01-23T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IJCAI 2025",
+        "type": "paper",
+        "deadline": "2025-01-23T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Montreal, Canada",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "RSS 2025",
+        "type": "paper",
+        "deadline": "2025-01-24T23:59:59Z",
+        "desc": "RSS",
+        "location": "Los Angeles, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2025",
+        "type": "paper",
+        "deadline": "2025-01-30T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IJCNN 2025",
+        "type": "submission",
+        "deadline": "2025-01-30T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Rome, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2025",
+        "type": "abstract",
+        "deadline": "2025-02-03T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Toronto, Canada",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "SGP 2025",
+        "type": "abstract",
+        "deadline": "2025-02-04T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "COLT 2025",
+        "type": "submission",
+        "deadline": "2025-02-06T16:59:59Z",
+        "desc": "Computational Learning Theory",
+        "location": "Lyon, France",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "SGP 2025",
+        "type": "paper",
+        "deadline": "2025-02-07T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2025",
+        "type": "paper",
+        "deadline": "2025-02-10T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Toronto, Canada",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "MathAI 2025",
+        "type": "abstract",
+        "deadline": "2025-02-14T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "ACL 2025",
+        "type": "paper",
+        "deadline": "2025-02-15T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "Vienna, Austria",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "MathAI 2025",
+        "type": "paper",
+        "deadline": "2025-02-19T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "RLC 2025",
+        "type": "abstract",
+        "deadline": "2025-02-21T23:59:59Z",
+        "desc": "RLC",
+        "location": "Edmonton, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "CoLLAs 2025",
+        "type": "abstract",
+        "deadline": "2025-02-26T23:59:59Z",
+        "desc": "CoLLAs",
+        "location": "Philadelphia, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2025",
+        "type": "abstract",
+        "deadline": "2025-02-28T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Wuhan, China",
+        "landmark": ""
+    },
+    {
+        "name": "RLC 2025",
+        "type": "paper",
+        "deadline": "2025-02-28T23:59:59Z",
+        "desc": "RLC",
+        "location": "Edmonton, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "IROS 2025",
+        "type": "paper",
+        "deadline": "2025-03-02T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Hangzhou, China",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "CoLLAs 2025",
+        "type": "paper",
+        "deadline": "2025-03-03T23:59:59Z",
+        "desc": "CoLLAs",
+        "location": "Philadelphia, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "abstract",
+        "deadline": "2025-03-04T09:59:59Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "ECML PKDD 2025",
+        "type": "abstract",
+        "deadline": "2025-03-07T23:59:59Z",
+        "desc": "ECML PKDD",
+        "location": "Porto, Portugal",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "paper",
+        "deadline": "2025-03-08T09:59:59Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "MathAI 2025",
+        "type": "notification",
+        "deadline": "2025-03-10T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "CoNLL 2025",
+        "type": "paper",
+        "deadline": "2025-03-14T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "ECML PKDD 2025",
+        "type": "paper",
+        "deadline": "2025-03-14T23:59:59Z",
+        "desc": "ECML PKDD",
+        "location": "Porto, Portugal",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2025",
+        "type": "paper",
+        "deadline": "2025-03-14T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Wuhan, China",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "notification",
+        "deadline": "2025-03-15T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2025",
+        "type": "supplementary",
+        "deadline": "2025-03-19T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Wuhan, China",
+        "landmark": ""
+    },
+    {
+        "name": "KSEM 2025",
+        "type": "submission",
+        "deadline": "2025-03-20T23:59:59Z",
+        "desc": "KSEM",
+        "location": "Macao, China",
+        "landmark": ""
+    },
+    {
+        "name": "COLM 2025",
+        "type": "abstract",
+        "deadline": "2025-03-22T23:59:59Z",
+        "desc": "COLM",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2025",
+        "type": "review_release",
+        "deadline": "2025-03-25T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "COLM 2025",
+        "type": "paper",
+        "deadline": "2025-03-28T23:59:59Z",
+        "desc": "COLM",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "camera_ready",
+        "deadline": "2025-03-29T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ICANN 2025",
+        "type": "submission",
+        "deadline": "2025-03-29T23:59:59Z",
+        "desc": "ICANN",
+        "location": "Kaunas, Lithuania",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2025",
+        "type": "rebuttal_end",
+        "deadline": "2025-03-31T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IJCNN 2025",
+        "type": "notification",
+        "deadline": "2025-03-31T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Rome, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ACM MM 2025",
+        "type": "abstract",
+        "deadline": "2025-04-04T23:59:59Z",
+        "desc": "ACM MM",
+        "location": "Dublin, Ireland",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2025",
+        "type": "rebuttal_start",
+        "deadline": "2025-04-04T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Toronto, Canada",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "SGP 2025",
+        "type": "camera_ready",
+        "deadline": "2025-04-05T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "abstract",
+        "deadline": "2025-04-08T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "paper",
+        "deadline": "2025-04-11T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ACM MM 2025",
+        "type": "paper",
+        "deadline": "2025-04-11T23:59:59Z",
+        "desc": "ACM MM",
+        "location": "Dublin, Ireland",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2025",
+        "type": "rebuttal_end",
+        "deadline": "2025-04-18T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Toronto, Canada",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "ACL 2025",
+        "type": "commitment_deadline",
+        "deadline": "2025-04-20T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "Vienna, Austria",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "IJCAI 2025",
+        "type": "notification",
+        "deadline": "2025-04-28T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Montreal, Canada",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "abstract",
+        "deadline": "2025-04-29T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2025",
+        "type": "notification",
+        "deadline": "2025-05-01T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IJCNN 2025",
+        "type": "camera_ready",
+        "deadline": "2025-05-01T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Rome, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "paper",
+        "deadline": "2025-05-06T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "review_release",
+        "deadline": "2025-05-09T23:59:59Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "RLC 2025",
+        "type": "notification",
+        "deadline": "2025-05-09T23:59:59Z",
+        "desc": "RLC",
+        "location": "Edmonton, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "rebuttal_start",
+        "deadline": "2025-05-10T00:00:00Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "NeurIPS 2025",
+        "type": "abstract",
+        "deadline": "2025-05-11T23:59:59Z",
+        "desc": "Neural Info. Processing Systems",
+        "location": "San Diego, USA",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ACL 2025",
+        "type": "notification",
+        "deadline": "2025-05-15T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "Vienna, Austria",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "NeurIPS 2025",
+        "type": "paper",
+        "deadline": "2025-05-15T23:59:59Z",
+        "desc": "Neural Info. Processing Systems",
+        "location": "San Diego, USA",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CIKM 2025",
+        "type": "abstract",
+        "deadline": "2025-05-16T23:59:00Z",
+        "desc": "CIKM",
+        "location": "Seoul, South Korea",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "notification",
+        "deadline": "2025-05-16T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "rebuttal_end",
+        "deadline": "2025-05-16T23:59:59Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "KDD 2025",
+        "type": "notification",
+        "deadline": "2025-05-16T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Toronto, Canada",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "NeurIPS 2025",
+        "type": "supplementary",
+        "deadline": "2025-05-22T23:59:59Z",
+        "desc": "Neural Info. Processing Systems",
+        "location": "San Diego, USA",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CIKM 2025",
+        "type": "paper",
+        "deadline": "2025-05-23T23:59:00Z",
+        "desc": "CIKM",
+        "location": "Seoul, South Korea",
+        "landmark": ""
+    },
+    {
+        "name": "CoNLL 2025",
+        "type": "notification",
+        "deadline": "2025-05-23T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "camera_ready",
+        "deadline": "2025-05-30T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ACL 2025",
+        "type": "camera_ready",
+        "deadline": "2025-05-30T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "Vienna, Austria",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "KSEM 2025",
+        "type": "notification",
+        "deadline": "2025-05-30T23:59:59Z",
+        "desc": "KSEM",
+        "location": "Macao, China",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2025",
+        "type": "camera_ready",
+        "deadline": "2025-06-06T23:59:00Z",
+        "desc": "SGP",
+        "location": "Bilbao, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2025",
+        "type": "notification",
+        "deadline": "2025-06-06T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Wuhan, China",
+        "landmark": ""
+    },
+    {
+        "name": "ICDM 2025",
+        "type": "paper",
+        "deadline": "2025-06-06T23:59:59Z",
+        "desc": "ICDM",
+        "location": "Washington DC, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ACM MM 2025",
+        "type": "rebuttal_start",
+        "deadline": "2025-06-09T23:59:59Z",
+        "desc": "ACM MM",
+        "location": "Dublin, Ireland",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2025",
+        "type": "camera_ready",
+        "deadline": "2025-06-09T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Vancouver, Canada",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "KSEM 2025",
+        "type": "camera_ready",
+        "deadline": "2025-06-15T23:59:59Z",
+        "desc": "KSEM",
+        "location": "Macao, China",
+        "landmark": ""
+    },
+    {
+        "name": "CoNLL 2025",
+        "type": "camera_ready",
+        "deadline": "2025-06-17T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "ACM MM 2025",
+        "type": "rebuttal_end",
+        "deadline": "2025-06-19T23:59:59Z",
+        "desc": "ACM MM",
+        "location": "Dublin, Ireland",
+        "landmark": ""
+    },
+    {
+        "name": "ICCV 2025",
+        "type": "notification",
+        "deadline": "2025-06-20T23:59:59Z",
+        "desc": "Intl. Conf. on Computer Vision",
+        "location": "Honolulu, Hawaii",
+        "landmark": "Eiffel Tower"
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "rebuttal_start",
+        "deadline": "2025-06-23T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "rebuttal_end",
+        "deadline": "2025-06-25T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2025",
+        "type": "camera_ready",
+        "deadline": "2025-06-27T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Wuhan, China",
+        "landmark": ""
+    },
+    {
+        "name": "IROS 2025",
+        "type": "notification",
+        "deadline": "2025-06-30T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Hangzhou, China",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "EMNLP (System Demonstrations Track) 2025",
+        "type": "paper",
+        "deadline": "2025-07-04T23:59:59Z",
+        "desc": "Empirical Methods in NLP",
+        "location": "Suzhou, China",
+        "landmark": "Parliament"
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "notification",
+        "deadline": "2025-07-10T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "registration",
+        "deadline": "2025-07-11T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "submission",
+        "deadline": "2025-07-18T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "supplementary",
+        "deadline": "2025-07-18T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "abstract",
+        "deadline": "2025-07-25T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "IROS 2025",
+        "type": "camera_ready",
+        "deadline": "2025-07-31T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Hangzhou, China",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "paper",
+        "deadline": "2025-08-01T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "CIKM 2025",
+        "type": "notification",
+        "deadline": "2025-08-04T23:59:00Z",
+        "desc": "CIKM",
+        "location": "Seoul, South Korea",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "supplementary",
+        "deadline": "2025-08-04T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "abstract",
+        "deadline": "2025-08-07T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "paper",
+        "deadline": "2025-08-14T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "ICOMP 2025",
+        "type": "abstract",
+        "deadline": "2025-08-15T23:59:59Z",
+        "desc": "ICOMP",
+        "location": "Abu Dhabi, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "ICOMP 2025",
+        "type": "paper",
+        "deadline": "2025-08-24T23:59:59Z",
+        "desc": "ICOMP",
+        "location": "Abu Dhabi, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "ICDM 2025",
+        "type": "notification",
+        "deadline": "2025-08-25T23:59:59Z",
+        "desc": "ICDM",
+        "location": "Washington DC, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "camera_ready",
+        "deadline": "2025-08-26T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "CIKM 2025",
+        "type": "camera_ready",
+        "deadline": "2025-08-27T23:59:00Z",
+        "desc": "CIKM",
+        "location": "Seoul, South Korea",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2025",
+        "type": "registration",
+        "deadline": "2025-09-03T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bologna, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "CHI 2026",
+        "type": "abstract",
+        "deadline": "2025-09-04T23:59:59Z",
+        "desc": "CHI",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "review_release",
+        "deadline": "2025-09-05T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "CHI 2026",
+        "type": "paper",
+        "deadline": "2025-09-11T23:59:59Z",
+        "desc": "CHI",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "registration",
+        "deadline": "2025-09-12T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "notification",
+        "deadline": "2025-09-15T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "ICRA 2026",
+        "type": "submission",
+        "deadline": "2025-09-15T23:59:59Z",
+        "desc": "Robotics and Automation",
+        "location": "Vienna, Austria",
+        "landmark": "London Eye"
+    },
+    {
+        "name": "ICASSP 2025",
+        "type": "submission",
+        "deadline": "2025-09-18T08:59:59Z",
+        "desc": "ICASSP",
+        "location": "Hyderabad, India",
+        "landmark": ""
+    },
+    {
+        "name": "ICASSP 2026",
+        "type": "submission",
+        "deadline": "2025-09-18T08:59:59Z",
+        "desc": "ICASSP",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "abstract",
+        "deadline": "2025-09-18T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "NeurIPS 2025",
+        "type": "notification",
+        "deadline": "2025-09-18T23:59:59Z",
+        "desc": "Neural Info. Processing Systems",
+        "location": "San Diego, USA",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ICLR 2026",
+        "type": "abstract",
+        "deadline": "2025-09-19T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "WACV 2026",
+        "type": "rebuttal_and_revision",
+        "deadline": "2025-09-19T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "submission",
+        "deadline": "2025-09-19T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "supplementary",
+        "deadline": "2025-09-19T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ICOMP 2025",
+        "type": "notification",
+        "deadline": "2025-09-22T23:59:59Z",
+        "desc": "ICOMP",
+        "location": "Abu Dhabi, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "ICLR 2026",
+        "type": "submission",
+        "deadline": "2025-09-24T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "paper",
+        "deadline": "2025-09-25T23:59:00Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2026",
+        "type": "abstract",
+        "deadline": "2025-09-25T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Tangier, Morocco",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "FG 2026",
+        "type": "abstract",
+        "deadline": "2025-09-25T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "ICDM 2025",
+        "type": "camera_ready",
+        "deadline": "2025-09-25T23:59:59Z",
+        "desc": "ICDM",
+        "location": "Washington DC, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WWW 2026",
+        "type": "abstract",
+        "deadline": "2025-09-30T23:59:59Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "abstract",
+        "deadline": "2025-10-01T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2026",
+        "type": "paper",
+        "deadline": "2025-10-02T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Tangier, Morocco",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "ALT 2026",
+        "type": "paper",
+        "deadline": "2025-10-02T23:59:59Z",
+        "desc": "ALT",
+        "location": "Toronto, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "IUI 2026",
+        "type": "abstract",
+        "deadline": "2025-10-03T23:59:59Z",
+        "desc": "IUI",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "submission",
+        "deadline": "2025-10-06T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "rebuttal_start",
+        "deadline": "2025-10-07T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "WWW 2026",
+        "type": "submission",
+        "deadline": "2025-10-07T23:59:59Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "paper",
+        "deadline": "2025-10-08T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2026",
+        "type": "supplementary",
+        "deadline": "2025-10-09T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Tangier, Morocco",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "IUI 2026",
+        "type": "paper",
+        "deadline": "2025-10-10T23:59:59Z",
+        "desc": "IUI",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "rebuttal_end",
+        "deadline": "2025-10-13T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "NeurIPS 2025",
+        "type": "camera_ready",
+        "deadline": "2025-10-23T23:59:59Z",
+        "desc": "Neural Info. Processing Systems",
+        "location": "San Diego, USA",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "notification",
+        "deadline": "2025-10-23T23:59:59Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "LREC 2026",
+        "type": "submission",
+        "deadline": "2025-10-24T23:59:59Z",
+        "desc": "LREC",
+        "location": "Palma, Mallorca, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "NLBSE 2026",
+        "type": "submission",
+        "deadline": "2025-11-03T23:59:59Z",
+        "desc": "NLBSE",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": ""
+    },
+    {
+        "name": "CHI 2026",
+        "type": "review_release",
+        "deadline": "2025-11-04T23:59:59Z",
+        "desc": "CHI",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "notification",
+        "deadline": "2025-11-06T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "notification",
+        "deadline": "2025-11-06T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "abstract",
+        "deadline": "2025-11-07T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "notification",
+        "deadline": "2025-11-08T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "ICLR 2026",
+        "type": "review_release",
+        "deadline": "2025-11-11T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "AAAI 2026",
+        "type": "camera_ready",
+        "deadline": "2025-11-13T23:59:59Z",
+        "desc": "Assoc. for the Advancement of AI",
+        "location": "Singapore, Singapore",
+        "landmark": "Marina Bay Sands"
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "paper",
+        "deadline": "2025-11-13T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "ALT 2026",
+        "type": "rebuttal_start",
+        "deadline": "2025-11-17T23:59:59Z",
+        "desc": "ALT",
+        "location": "Toronto, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "ESANN 2026",
+        "type": "paper",
+        "deadline": "2025-11-19T23:59:59Z",
+        "desc": "ESANN",
+        "location": "Bruges, Belgium",
+        "landmark": ""
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "supplementary",
+        "deadline": "2025-11-20T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "rebuttal_start",
+        "deadline": "2025-11-21T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "ALT 2026",
+        "type": "rebuttal_end",
+        "deadline": "2025-11-23T23:59:59Z",
+        "desc": "ALT",
+        "location": "Toronto, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "WWW 2026",
+        "type": "rebuttal_start",
+        "deadline": "2025-11-24T00:00:00Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "rebuttal_end",
+        "deadline": "2025-11-25T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "WSDM 2026",
+        "type": "notification",
+        "deadline": "2025-11-27T23:59:59Z",
+        "desc": "WSDM",
+        "location": "Boise, United States",
+        "landmark": ""
+    },
+    {
+        "name": "NLBSE 2026",
+        "type": "notification",
+        "deadline": "2025-12-01T23:59:59Z",
+        "desc": "NLBSE",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": ""
+    },
+    {
+        "name": "WWW 2026",
+        "type": "rebuttal_end",
+        "deadline": "2025-12-01T23:59:59Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "ICLR 2026",
+        "type": "rebuttal_end",
+        "deadline": "2025-12-03T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "CHI 2026",
+        "type": "rebuttal_and_revision",
+        "deadline": "2025-12-04T23:59:59Z",
+        "desc": "CHI",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "CPAL 2026",
+        "type": "abstract",
+        "deadline": "2025-12-10T23:59:59Z",
+        "desc": "CPAL",
+        "location": "T\u00fcbingen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "notification",
+        "deadline": "2025-12-11T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "CPAL 2026",
+        "type": "submission",
+        "deadline": "2025-12-12T23:59:59Z",
+        "desc": "CPAL",
+        "location": "T\u00fcbingen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IUI 2026",
+        "type": "notification",
+        "deadline": "2025-12-12T23:59:59Z",
+        "desc": "IUI",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "CPAL 2026",
+        "type": "submission",
+        "deadline": "2025-12-15T23:59:59Z",
+        "desc": "CPAL",
+        "location": "T\u00fcbingen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "ALT 2026",
+        "type": "notification",
+        "deadline": "2025-12-18T23:59:59Z",
+        "desc": "ALT",
+        "location": "Toronto, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "notification",
+        "deadline": "2025-12-22T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "ACL 2026",
+        "type": "paper",
+        "deadline": "2026-01-05T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "San Diego, USA",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "abstract",
+        "deadline": "2026-01-08T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "abstract",
+        "deadline": "2026-01-09T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "WACV 2026",
+        "type": "camera_ready",
+        "deadline": "2026-01-10T23:59:59Z",
+        "desc": "WACV",
+        "location": "Tucson, Arizona, USA",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "abstract",
+        "deadline": "2026-01-12T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "abstract",
+        "deadline": "2026-01-12T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-13T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-13T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "submission",
+        "deadline": "2026-01-13T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "WWW 2026",
+        "type": "notification",
+        "deadline": "2026-01-13T23:59:59Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-15T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CHI 2026",
+        "type": "notification",
+        "deadline": "2026-01-15T23:59:59Z",
+        "desc": "CHI",
+        "location": "Barcelona, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "submission",
+        "deadline": "2026-01-15T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "SIGIR 2026",
+        "type": "abstract",
+        "deadline": "2026-01-15T23:59:59Z",
+        "desc": "SIGIR",
+        "location": "Melbourne, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "paper",
+        "deadline": "2026-01-19T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "paper",
+        "deadline": "2026-01-19T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "paper",
+        "deadline": "2026-01-22T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "AISTATS 2026",
+        "type": "notification",
+        "deadline": "2026-01-22T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Tangier, Morocco",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "review_release",
+        "deadline": "2026-01-22T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-01-22T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "ICLR 2026",
+        "type": "notification",
+        "deadline": "2026-01-22T23:59:59Z",
+        "desc": "Intl. Conf. on Learning Representations",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": "Christ the Redeemer"
+    },
+    {
+        "name": "SIGIR 2026",
+        "type": "submission",
+        "deadline": "2026-01-22T23:59:59Z",
+        "desc": "SIGIR",
+        "location": "Melbourne, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-23T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ESANN 2026",
+        "type": "notification",
+        "deadline": "2026-01-23T23:59:59Z",
+        "desc": "ESANN",
+        "location": "Bruges, Belgium",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2026",
+        "type": "abstract",
+        "deadline": "2026-01-23T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Seoul, South Korea",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "IUI 2026",
+        "type": "camera_ready",
+        "deadline": "2026-01-23T23:59:59Z",
+        "desc": "IUI",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "IUI 2026",
+        "type": "registration",
+        "deadline": "2026-01-23T23:59:59Z",
+        "desc": "IUI",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "abstract",
+        "deadline": "2026-01-23T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "BIS 2026",
+        "type": "submission",
+        "deadline": "2026-01-25T23:59:59Z",
+        "desc": "BIS",
+        "location": "Prague, Czech Republic",
+        "landmark": ""
+    },
+    {
+        "name": "WWW 2026",
+        "type": "camera_ready",
+        "deadline": "2026-01-25T23:59:59Z",
+        "desc": "WWW",
+        "location": "Dubai, UAE",
+        "landmark": ""
+    },
+    {
+        "name": "NLBSE 2026",
+        "type": "camera_ready",
+        "deadline": "2026-01-26T23:59:59Z",
+        "desc": "NLBSE",
+        "location": "Rio de Janeiro, Brazil",
+        "landmark": ""
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-27T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-01-27T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ICML 2026",
+        "type": "paper",
+        "deadline": "2026-01-28T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Seoul, South Korea",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-01-29T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "RSS 2026",
+        "type": "paper",
+        "deadline": "2026-01-30T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "AISTATS 2026",
+        "type": "camera_ready",
+        "deadline": "2026-01-31T23:59:59Z",
+        "desc": "AI & Statistics",
+        "location": "Tangier, Morocco",
+        "landmark": "Caves of Hercules"
+    },
+    {
+        "name": "CEC 2026",
+        "type": "paper",
+        "deadline": "2026-01-31T23:59:59Z",
+        "desc": "CEC",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "IJCNN 2026",
+        "type": "submission",
+        "deadline": "2026-01-31T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2026",
+        "type": "abstract",
+        "deadline": "2026-02-01T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Jeju, Korea",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "MathAI 2026",
+        "type": "abstract",
+        "deadline": "2026-02-01T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "abstract",
+        "deadline": "2026-02-02T22:59:00Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "paper",
+        "deadline": "2026-02-04T22:59:00Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "CHIL 2026",
+        "type": "paper",
+        "deadline": "2026-02-04T23:59:59Z",
+        "desc": "CHIL",
+        "location": "SEATTLE, USA",
+        "landmark": ""
+    },
+    {
+        "name": "COLT 2026",
+        "type": "submission",
+        "deadline": "2026-02-04T23:59:59Z",
+        "desc": "Computational Learning Theory",
+        "location": "San Diego, United States",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "Eurographics 2026",
+        "type": "notification",
+        "deadline": "2026-02-06T23:59:59Z",
+        "desc": "Eurographics",
+        "location": "Aachen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "supplementary",
+        "deadline": "2026-02-06T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2026",
+        "type": "paper",
+        "deadline": "2026-02-08T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Jeju, Korea",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-02-10T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-02-10T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "AAMAS 2026",
+        "type": "camera_ready",
+        "deadline": "2026-02-11T23:59:59Z",
+        "desc": "AAMAS",
+        "location": "Paphos, Cyprus",
+        "landmark": ""
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "abstract",
+        "deadline": "2026-02-12T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "abstract",
+        "deadline": "2026-02-13T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "LREC 2026",
+        "type": "notification",
+        "deadline": "2026-02-13T23:59:59Z",
+        "desc": "LREC",
+        "location": "Palma, Mallorca, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "submission",
+        "deadline": "2026-02-14T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "CoNLL 2026",
+        "type": "paper",
+        "deadline": "2026-02-19T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "San Diego, USA",
+        "landmark": ""
+    },
+    {
+        "name": "MathAI 2026",
+        "type": "paper",
+        "deadline": "2026-02-19T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "CVPR 2026",
+        "type": "notification",
+        "deadline": "2026-02-20T23:59:59Z",
+        "desc": "Computer Vision & Pattern Recognition",
+        "location": "Denver, USA",
+        "landmark": "Red Rocks Amphitheatre"
+    },
+    {
+        "name": "Eurographics 2026",
+        "type": "camera_ready",
+        "deadline": "2026-02-20T23:59:59Z",
+        "desc": "Eurographics",
+        "location": "Aachen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-02-24T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "submission",
+        "deadline": "2026-02-25T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "registration",
+        "deadline": "2026-02-26T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "paper",
+        "deadline": "2026-02-26T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "paper",
+        "deadline": "2026-02-27T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "RLC 2026",
+        "type": "abstract",
+        "deadline": "2026-03-02T12:00:00Z",
+        "desc": "RLC",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "notification",
+        "deadline": "2026-03-02T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "IROS 2026",
+        "type": "paper",
+        "deadline": "2026-03-02T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Pittsburgh, USA",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "BIS 2026",
+        "type": "notification",
+        "deadline": "2026-03-04T23:59:59Z",
+        "desc": "BIS",
+        "location": "Prague, Czech Republic",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "notification",
+        "deadline": "2026-03-04T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "notification",
+        "deadline": "2026-03-04T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "supplementary",
+        "deadline": "2026-03-04T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "paper",
+        "deadline": "2026-03-05T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "IROS 2026",
+        "type": "paper",
+        "deadline": "2026-03-05T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Pittsburgh, USA",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "RLC 2026",
+        "type": "paper",
+        "deadline": "2026-03-06T12:00:00Z",
+        "desc": "RLC",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "LREC 2026",
+        "type": "camera_ready",
+        "deadline": "2026-03-06T23:59:59Z",
+        "desc": "LREC",
+        "location": "Palma, Mallorca, Spain",
+        "landmark": ""
+    },
+    {
+        "name": "CHIL 2026",
+        "type": "review_release",
+        "deadline": "2026-03-10T23:59:59Z",
+        "desc": "CHIL",
+        "location": "SEATTLE, USA",
+        "landmark": ""
+    },
+    {
+        "name": "MathAI 2026",
+        "type": "notification",
+        "deadline": "2026-03-10T23:59:59Z",
+        "desc": "MathAI",
+        "location": "Sochi, Russia",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "supplementary",
+        "deadline": "2026-03-12T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "ACL 2026",
+        "type": "commitment_deadline",
+        "deadline": "2026-03-14T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "San Diego, USA",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "CEC 2026",
+        "type": "notification",
+        "deadline": "2026-03-15T23:59:59Z",
+        "desc": "CEC",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "IJCNN 2026",
+        "type": "notification",
+        "deadline": "2026-03-15T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "ICANN 2026",
+        "type": "abstract",
+        "deadline": "2026-03-16T23:59:59Z",
+        "desc": "ICANN",
+        "location": "Padua, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ICANN 2026",
+        "type": "submission",
+        "deadline": "2026-03-16T23:59:59Z",
+        "desc": "ICANN",
+        "location": "Padua, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "notification",
+        "deadline": "2026-03-16T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-03-17T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CHIL 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-03-24T23:59:59Z",
+        "desc": "CHIL",
+        "location": "SEATTLE, USA",
+        "landmark": ""
+    },
+    {
+        "name": "BIS 2026",
+        "type": "camera_ready",
+        "deadline": "2026-03-25T23:59:59Z",
+        "desc": "BIS",
+        "location": "Prague, Czech Republic",
+        "landmark": ""
+    },
+    {
+        "name": "COLM 2026",
+        "type": "abstract",
+        "deadline": "2026-03-26T23:59:59Z",
+        "desc": "COLM",
+        "location": "San Francisco, USA",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "camera_ready",
+        "deadline": "2026-03-26T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "review_release",
+        "deadline": "2026-03-27T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-03-27T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "COLM 2026",
+        "type": "paper",
+        "deadline": "2026-03-31T23:59:59Z",
+        "desc": "COLM",
+        "location": "San Francisco, USA",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "notification",
+        "deadline": "2026-04-02T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-02T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "SIGIR 2026",
+        "type": "notification",
+        "deadline": "2026-04-02T23:59:59Z",
+        "desc": "SIGIR",
+        "location": "Melbourne, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "COLT 2026",
+        "type": "review_release",
+        "deadline": "2026-04-03T00:00:00Z",
+        "desc": "Computational Learning Theory",
+        "location": "San Diego, United States",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "Eurographics 2026",
+        "type": "registration",
+        "deadline": "2026-04-03T23:59:59Z",
+        "desc": "Eurographics",
+        "location": "Aachen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-04-03T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ACL 2026",
+        "type": "notification",
+        "deadline": "2026-04-04T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "San Diego, USA",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "KDD 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-04T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Jeju, Korea",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-07T00:00:00Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-04-07T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-04-07T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-07T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "notification",
+        "deadline": "2026-04-08T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "CHIL 2026",
+        "type": "notification",
+        "deadline": "2026-04-09T23:59:59Z",
+        "desc": "CHIL",
+        "location": "SEATTLE, USA",
+        "landmark": ""
+    },
+    {
+        "name": "COLT 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-10T00:00:00Z",
+        "desc": "Computational Learning Theory",
+        "location": "San Diego, United States",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-04-10T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-04-10T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "SGP 2026",
+        "type": "abstract",
+        "deadline": "2026-04-13T22:59:00Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "paper",
+        "deadline": "2026-04-15T22:59:00Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "CEC 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-15T23:59:59Z",
+        "desc": "CEC",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "IJCNN 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-15T23:59:59Z",
+        "desc": "IJCNN",
+        "location": "Maastricht, Netherlands",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "review_release",
+        "deadline": "2026-04-17T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-04-18T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Jeju, Korea",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "ACL 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-19T23:59:59Z",
+        "desc": "Comp. Linguistics",
+        "location": "San Diego, USA",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "COLT 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-04-20T23:59:59Z",
+        "desc": "Computational Learning Theory",
+        "location": "San Diego, United States",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-04-21T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-04-21T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "SIGGRAPH 2026",
+        "type": "submission",
+        "deadline": "2026-04-21T22:00:00Z",
+        "desc": "Computer Graphics",
+        "location": "Los Angeles, United States",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "CoNLL 2026",
+        "type": "notification",
+        "deadline": "2026-04-21T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "San Diego, USA",
+        "landmark": ""
+    },
+    {
+        "name": "FG 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-21T23:59:59Z",
+        "desc": "FG",
+        "location": "Kyoto, Japan",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-24T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-04-24T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "RSS 2026",
+        "type": "notification",
+        "deadline": "2026-04-27T23:59:59Z",
+        "desc": "RSS",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "notification",
+        "deadline": "2026-04-29T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "notification",
+        "deadline": "2026-04-29T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "SIGIR 2026",
+        "type": "camera_ready",
+        "deadline": "2026-04-29T23:59:59Z",
+        "desc": "SIGIR",
+        "location": "Melbourne, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "SIGIR 2026",
+        "type": "registration",
+        "deadline": "2026-04-29T23:59:59Z",
+        "desc": "SIGIR",
+        "location": "Melbourne, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ICML 2026",
+        "type": "notification",
+        "deadline": "2026-04-30T23:59:59Z",
+        "desc": "Intl. Conf. on Machine Learning",
+        "location": "Seoul, South Korea",
+        "landmark": "Convention Center"
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-05-01T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "review_release",
+        "deadline": "2026-05-02T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "COLT 2026",
+        "type": "notification",
+        "deadline": "2026-05-04T00:00:00Z",
+        "desc": "Computational Learning Theory",
+        "location": "San Diego, United States",
+        "landmark": "Balboa Park"
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "review_release",
+        "deadline": "2026-05-07T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "rebuttal_start",
+        "deadline": "2026-05-07T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "RLC 2026",
+        "type": "notification",
+        "deadline": "2026-05-08T23:59:59Z",
+        "desc": "RLC",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "RuleML+RR 2026",
+        "type": "abstract",
+        "deadline": "2026-05-08T23:59:59Z",
+        "desc": "RuleML+RR",
+        "location": "Vilnius, Lithuania",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-05-11T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "FAccT 2026",
+        "type": "camera_ready",
+        "deadline": "2026-05-11T23:59:59Z",
+        "desc": "FAccT",
+        "location": "Montreal, Canada",
+        "landmark": ""
+    },
+    {
+        "name": "CoNLL 2026",
+        "type": "camera_ready",
+        "deadline": "2026-05-12T23:59:59Z",
+        "desc": "CoNLL",
+        "location": "San Diego, USA",
+        "landmark": ""
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "rebuttal_end",
+        "deadline": "2026-05-14T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "ECAI 2026",
+        "type": "camera_ready",
+        "deadline": "2026-05-15T23:59:59Z",
+        "desc": "ECAI",
+        "location": "Bremen, Germany",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "notification",
+        "deadline": "2026-05-15T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "IJCAI 2026",
+        "type": "camera_ready",
+        "deadline": "2026-05-15T23:59:59Z",
+        "desc": "Intl. Joint Conf. on AI",
+        "location": "Bremen, Germany",
+        "landmark": "Oriental Pearl Tower"
+    },
+    {
+        "name": "RuleML+RR 2026",
+        "type": "submission",
+        "deadline": "2026-05-15T23:59:59Z",
+        "desc": "RuleML+RR",
+        "location": "Vilnius, Lithuania",
+        "landmark": ""
+    },
+    {
+        "name": "KDD 2026",
+        "type": "notification",
+        "deadline": "2026-05-16T23:59:59Z",
+        "desc": "Knowledge Discovery & Data Mining",
+        "location": "Jeju, Korea",
+        "landmark": "Seongsan Ilchulbong"
+    },
+    {
+        "name": "EMNLP 2026",
+        "type": "paper",
+        "deadline": "2026-05-19T23:59:59Z",
+        "desc": "Empirical Methods in NLP",
+        "location": "Budapest, Hungary",
+        "landmark": "Parliament"
+    },
+    {
+        "name": "SGP 2026",
+        "type": "notification",
+        "deadline": "2026-05-25T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "ICANN 2026",
+        "type": "notification",
+        "deadline": "2026-05-29T23:59:59Z",
+        "desc": "ICANN",
+        "location": "Padua, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "ICDM 2026",
+        "type": "abstract",
+        "deadline": "2026-05-30T23:59:59Z",
+        "desc": "ICDM",
+        "location": "Shenyang, China",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-04T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "notification",
+        "deadline": "2026-06-05T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "ICDM 2026",
+        "type": "paper",
+        "deadline": "2026-06-06T23:59:59Z",
+        "desc": "ICDM",
+        "location": "Shenyang, China",
+        "landmark": ""
+    },
+    {
+        "name": "SGP 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-11T23:59:59Z",
+        "desc": "SGP",
+        "location": "Bern, Switzerland",
+        "landmark": ""
+    },
+    {
+        "name": "ICDAR 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-15T23:59:59Z",
+        "desc": "ICDAR",
+        "location": "Vienna, Austria",
+        "landmark": ""
+    },
+    {
+        "name": "IROS 2026",
+        "type": "notification",
+        "deadline": "2026-06-16T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Pittsburgh, USA",
+        "landmark": "Tokyo Tower"
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "notification",
+        "deadline": "2026-06-17T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "Interspeech 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-19T23:59:59Z",
+        "desc": "Interspeech",
+        "location": "Sydney, Australia",
+        "landmark": ""
+    },
+    {
+        "name": "MICCAI 2026",
+        "type": "notification",
+        "deadline": "2026-06-26T23:59:59Z",
+        "desc": "Medical Image Computing",
+        "location": "Abu Dhabi, UAE",
+        "landmark": "Sheikh Zayed Mosque"
+    },
+    {
+        "name": "RuleML+RR 2026",
+        "type": "notification",
+        "deadline": "2026-06-26T23:59:59Z",
+        "desc": "RuleML+RR",
+        "location": "Vilnius, Lithuania",
+        "landmark": ""
+    },
+    {
+        "name": "ECCV 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-27T23:59:59Z",
+        "desc": "European Conf. on Computer Vision",
+        "location": "Malm\u00f6, Sweden",
+        "landmark": "Turning Torso"
+    },
+    {
+        "name": "ICANN 2026",
+        "type": "camera_ready",
+        "deadline": "2026-06-29T23:59:59Z",
+        "desc": "ICANN",
+        "location": "Padua, Italy",
+        "landmark": ""
+    },
+    {
+        "name": "IROS 2026",
+        "type": "camera_ready",
+        "deadline": "2026-07-10T23:59:59Z",
+        "desc": "Intelligent Robots and Systems",
+        "location": "Pittsburgh, USA",
+        "landmark": "Tokyo Tower"
+    }
+]
