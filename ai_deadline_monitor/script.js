@@ -15,32 +15,40 @@ function setupDynamicFontSize() {
     const MIN_FONT_SIZE = 10;
     const MAX_FONT_SIZE = 24;
     const THRESHOLD = 0.5; // Only update if change is > 0.5px
-    
+
     let currentFontSize = BASE_FONT_SIZE;
     let debounceTimer = null;
     let lastWidth = 0;
     let lastHeight = 0;
+    let updateCount = 0;
+    const MAX_UPDATES_PER_SECOND = 10; // Prevent runaway updates
 
     function updateFontSize() {
+        // Rate limiting to prevent infinite loops
+        updateCount++;
+        if (updateCount > MAX_UPDATES_PER_SECOND) {
+            return;
+        }
+
         const containerWidth = container.offsetWidth;
         const containerHeight = container.offsetHeight;
-        
+
         // Skip if size hasn't changed significantly (prevents feedback loop)
         if (Math.abs(containerWidth - lastWidth) < 5 && Math.abs(containerHeight - lastHeight) < 5) {
             return;
         }
         lastWidth = containerWidth;
         lastHeight = containerHeight;
-        
+
         // Calculate scale based on smaller dimension for better fit
         const widthScale = containerWidth / BASE_WIDTH;
         const heightScale = containerHeight / 600; // base height reference
         const scale = Math.min(widthScale, heightScale);
-        
+
         // Calculate new font size with limits
         let newFontSize = BASE_FONT_SIZE * scale;
         newFontSize = Math.max(MIN_FONT_SIZE, Math.min(MAX_FONT_SIZE, newFontSize));
-        
+
         // Only apply if change exceeds threshold (prevents jitter)
         if (Math.abs(newFontSize - currentFontSize) > THRESHOLD) {
             currentFontSize = newFontSize;
@@ -59,17 +67,35 @@ function setupDynamicFontSize() {
         });
     }
 
-    // Use ResizeObserver for efficient size tracking
-    const resizeObserver = new ResizeObserver((entries) => {
-        debouncedUpdate();
-    });
+    // Reset update counter every second
+    setInterval(() => {
+        updateCount = 0;
+    }, 1000);
 
-    resizeObserver.observe(container);
-    
+    // Use ResizeObserver for efficient size tracking with error handling
+    let resizeObserver = null;
+    try {
+        resizeObserver = new ResizeObserver((entries) => {
+            debouncedUpdate();
+        });
+        resizeObserver.observe(container);
+    } catch (e) {
+        console.warn('ResizeObserver failed:', e);
+        // Fallback to window resize
+        window.addEventListener('resize', debouncedUpdate);
+    }
+
     // Initial update
     lastWidth = container.offsetWidth;
     lastHeight = container.offsetHeight;
     updateFontSize();
+
+    // Cleanup on page unload to prevent memory leaks
+    window.addEventListener('beforeunload', () => {
+        if (resizeObserver) {
+            resizeObserver.disconnect();
+        }
+    });
 }
 
 // Setup Event Listeners
@@ -81,7 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
             updateMonitor();
         });
     }
-    
+
     // Initialize dynamic font sizing
     setupDynamicFontSize();
 });
@@ -291,18 +317,34 @@ function updateClock() {
     if (timeEl) timeEl.innerText = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 }
 
-// Init
-setInterval(() => {
-    // Only update timer on existing DOM to save perf? 
-    // Or just run updateMonitor?
-    // Running full updateMonitor every second with 300 items might be heavy on DOM.
-    // Better to just update timers.
-    // BUT for deadlines monitor, full update is safe enough on modern machines.
-    // Let's optimize slightly: updateMonitor called fully only on search/toggle.
-    // Timers updated separately?
-    // For MVPI, full update is fine.
-    updateMonitor();
+// Optimized timer update function (only updates numbers, not full DOM)
+function updateTimersOnly() {
+    // Update hero timer
+    const heroTitle = document.querySelector('.hero-title');
+    if (heroTitle) {
+        const heroName = heroTitle.textContent;
+        const heroEvent = conferences.find(c => c.name === heroName);
+        if (heroEvent) {
+            const heroTime = getTimeRemaining(heroEvent.deadline);
+            const d = document.getElementById('hero-days'); if (d) d.textContent = heroTime.days;
+            const h = document.getElementById('hero-hours'); if (h) h.textContent = String(heroTime.hours).padStart(2, '0');
+            const m = document.getElementById('hero-minutes'); if (m) m.textContent = String(heroTime.minutes).padStart(2, '0');
+            const s = document.getElementById('hero-seconds'); if (s) s.textContent = String(heroTime.seconds).padStart(2, '0');
+        }
+    }
+
+    // Update clock
     updateClock();
+}
+
+// Full update interval (every 60 seconds to catch new deadlines)
+setInterval(() => {
+    updateMonitor();
+}, 60000);
+
+// Fast timer update (every second, but only updates timer numbers)
+setInterval(() => {
+    updateTimersOnly();
 }, 1000);
 
 // Initial Load
