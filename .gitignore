@@ -13,3 +13,4 @@ browser_storage/
 
 # Generated Data (Optional - remove if you want to commit the cache)
 # ai_deadline_monitor/data.js
+monitor.log

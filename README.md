@@ -1,4 +1,4 @@
-# AI Conference Deadline Monitor 📅
+# AI Conference Deadline Monitor v1.1 📅
 
 A beautiful, desktop-native dashboard to track upcoming Artificial Intelligence conference deadlines (CVPR, NeurIPS, ICML, AAAI, etc.).  
 Features a minimal "Academic" aesthetic, real-time search, and persistent favorites.
@@ -132,3 +132,9 @@ python app.py
 ### License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+## 📝 Changelog
+
+### v1.1
+- **Direct Links**: specific conference names and titles are now clickable links opening the official conference or submission page.
+- **Improved Navigation**: Links now open in your default system browser (Chrome/Safari) instead of the internal view, preventing layout issues.

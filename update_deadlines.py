@@ -119,7 +119,8 @@ def fetch_conferences():
                             "deadline": iso_deadline,
                             "desc": desc,
                             "location": location,
-                            "landmark": landmark
+                            "landmark": landmark,
+                            "link": item.get('link', '')
                         }
                         conferences.append(conf_obj)
 

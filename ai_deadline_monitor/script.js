@@ -47,10 +47,12 @@ function createCardHTML(evt, isFav) {
     const starClass = isFav ? 'active' : '';
     const starIcon = isFav ? '★' : '☆';
 
+    const linkHTML = evt.link ? `<a href="${evt.link}" target="_self" class="card-link" onclick="event.stopPropagation();">${evt.name}</a>` : evt.name;
+
     return `
     <div class="card">
         <div class="card-info">
-            <div class="card-title">${evt.name}</div>
+            <div class="card-title">${linkHTML}</div>
             <div class="card-desc">${evt.type}</div>
         </div>
         <div class="card-location-group">
@@ -116,6 +118,9 @@ function updateMonitor() {
     const heroFavClass = favorites.includes(heroEvent.name) ? 'active' : '';
     const heroFavIcon = favorites.includes(heroEvent.name) ? '★' : '☆';
 
+    const heroLinkHTML = heroEvent.link ?
+        `<a href="${heroEvent.link}" target="_self" class="hero-link-btn">Visit Website &rarr;</a>` : '';
+
     const heroHTML = `
         <div class="hero-card">
             <div class="hero-info">
@@ -131,6 +136,7 @@ function updateMonitor() {
                         ${heroEvent.location}
                     </div>
                 </div>
+                ${heroLinkHTML}
             </div>
             <div class="hero-timer">
                 <div class="timer-unit">

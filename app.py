@@ -6,12 +6,28 @@ from PyQt6.QtCore import QUrl, Qt
 
 from PyQt6.QtWebEngineCore import QWebEngineProfile, QWebEnginePage
 
+from PyQt6.QtGui import QDesktopServices
+import webbrowser
+
+class CustomWebEnginePage(QWebEnginePage):
+    def acceptNavigationRequest(self, url, _type, isMainFrame):
+        # Open http/https links in system browser
+        # Intercept ALL http/https requests to safety open in external browser
+        # This prevents the app from navigating away from the local app
+        if url.scheme() in ['http', 'https']:
+            try:
+                webbrowser.open(url.toString())
+            except Exception as e:
+                print(f"Error opening URL: {e}")
+            return False
+        return super().acceptNavigationRequest(url, _type, isMainFrame)
+
 class DeadlineMonitor(QMainWindow):
     def __init__(self):
         super().__init__()
         
         # Window Setup
-        self.setWindowTitle("AI Conference Deadline Monitor")
+        self.setWindowTitle("AI Conference Deadline Monitor v1.1")
         self.setGeometry(100, 100, 1200, 800)
         
         # Setup Persistent Profile for LocalStorage
@@ -21,7 +37,7 @@ class DeadlineMonitor(QMainWindow):
         
         # Setup Web View with Custom Page
         self.browser = QWebEngineView()
-        self.page = QWebEnginePage(self.profile, self.browser)
+        self.page = CustomWebEnginePage(self.profile, self.browser)
         self.browser.setPage(self.page)
         
         # Load local HTML file
