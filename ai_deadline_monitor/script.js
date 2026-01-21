@@ -49,11 +49,14 @@ function createCardHTML(evt, isFav) {
 
     const linkHTML = evt.link ? `<a href="${evt.link}" target="_self" class="card-link" onclick="event.stopPropagation();">${evt.name}</a>` : evt.name;
 
+    const accRateHTML = evt.acceptance_rates ? `<div class="acceptance-rate">Acceptance: ${evt.acceptance_rates}</div>` : '';
+
     return `
     <div class="card">
         <div class="card-info">
             <div class="card-title">${linkHTML}</div>
             <div class="card-desc">${evt.type}</div>
+            ${accRateHTML}
         </div>
         <div class="card-location-group">
             <div class="card-location">${evt.location}</div>
@@ -121,6 +124,9 @@ function updateMonitor() {
     const heroLinkHTML = heroEvent.link ?
         `<a href="${heroEvent.link}" target="_self" class="hero-link-btn">Visit Website &rarr;</a>` : '';
 
+    const heroAccHTML = heroEvent.acceptance_rates ?
+        `<div class="hero-acceptance">Acceptance: ${heroEvent.acceptance_rates}</div>` : '';
+
     const heroHTML = `
         <div class="hero-card">
             <div class="hero-info">
@@ -136,6 +142,7 @@ function updateMonitor() {
                         ${heroEvent.location}
                     </div>
                 </div>
+                ${heroAccHTML}
                 ${heroLinkHTML}
             </div>
             <div class="hero-timer">

@@ -6,7 +6,8 @@ const conferences = [
         "desc": "IEEE International Conference on Robotics and Automation",
         "location": "Atlanta, USA",
         "landmark": "London Eye",
-        "link": "https://2025.ieee-icra.org"
+        "link": "https://2025.ieee-icra.org",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2025",
@@ -15,7 +16,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, USA",
         "landmark": "",
-        "link": "https://wacv2025.thecvf.com/"
+        "link": "https://wacv2025.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WSDM 2025",
@@ -24,7 +26,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Hannover, Germany",
         "landmark": "",
-        "link": "https://www.wsdm-conference.org/2025/"
+        "link": "https://www.wsdm-conference.org/2025/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "AAAI 2025",
@@ -33,7 +36,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Philadelphia, Pennsylvania",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-25/"
+        "link": "https://aaai.org/conference/aaai/aaai-25/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "WSDM 2025",
@@ -42,7 +46,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Hannover, Germany",
         "landmark": "",
-        "link": "https://www.wsdm-conference.org/2025/"
+        "link": "https://www.wsdm-conference.org/2025/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "AAAI 2025",
@@ -51,7 +56,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Philadelphia, Pennsylvania",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-25/"
+        "link": "https://aaai.org/conference/aaai/aaai-25/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "CHI 2025",
@@ -60,7 +66,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Yokohama, Japan",
         "landmark": "",
-        "link": "https://chi2025.acm.org/"
+        "link": "https://chi2025.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHI 2025",
@@ -69,7 +76,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Yokohama, Japan",
         "landmark": "",
-        "link": "https://chi2025.acm.org/"
+        "link": "https://chi2025.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "COLING 2025",
@@ -78,7 +86,8 @@ const conferences = [
         "desc": "International Conference on Computational Linguistics",
         "location": "Abu Dhabi, UAE",
         "landmark": "",
-        "link": "https://coling2025.org/"
+        "link": "https://coling2025.org/",
+        "acceptance_rates": "'22: 33.4% | '20: 33.4% | '18: 37.4%"
     },
     {
         "name": "ICLR 2025",
@@ -87,7 +96,8 @@ const conferences = [
         "desc": "International Conference on Learning Representations",
         "location": "Singapore, Singapore",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2025"
+        "link": "https://iclr.cc/Conferences/2025",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "ALT 2025",
@@ -96,7 +106,8 @@ const conferences = [
         "desc": "International Conference on Algorithmic Learning Theory",
         "location": "Milan, Italy",
         "landmark": "",
-        "link": "https://algorithmiclearningtheory.org/alt2025/"
+        "link": "https://algorithmiclearningtheory.org/alt2025/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICLR 2025",
@@ -105,7 +116,8 @@ const conferences = [
         "desc": "International Conference on Learning Representations",
         "location": "Singapore, Singapore",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2025"
+        "link": "https://iclr.cc/Conferences/2025",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "ECIR 2025",
@@ -114,7 +126,8 @@ const conferences = [
         "desc": "European Conference on Information Retrieval",
         "location": "Lucca, Tuscany",
         "landmark": "",
-        "link": "https://ecir2025.eu/"
+        "link": "https://ecir2025.eu/",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2025",
@@ -123,7 +136,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Mai Khao, Thailand",
         "landmark": "Caves of Hercules",
-        "link": "https://aistats.org/aistats2025"
+        "link": "https://aistats.org/aistats2025",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "Eurographics 2025",
@@ -132,7 +146,8 @@ const conferences = [
         "desc": "The 46th Annual Conference of the European Association for Computer Graphics",
         "location": "London, UK",
         "landmark": "",
-        "link": "https://www.eg.org/wp/event/eurographics-2025/"
+        "link": "https://www.eg.org/wp/event/eurographics-2025/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2025",
@@ -141,7 +156,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Detroit, United States",
         "landmark": "",
-        "link": "https://aamas2025.org/"
+        "link": "https://aamas2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECIR 2025",
@@ -150,7 +166,8 @@ const conferences = [
         "desc": "European Conference on Information Retrieval",
         "location": "Lucca, Tuscany",
         "landmark": "",
-        "link": "https://ecir2025.eu/"
+        "link": "https://ecir2025.eu/",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2025",
@@ -159,7 +176,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Mai Khao, Thailand",
         "landmark": "Caves of Hercules",
-        "link": "https://aistats.org/aistats2025"
+        "link": "https://aistats.org/aistats2025",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "NAACL 2025",
@@ -168,7 +186,8 @@ const conferences = [
         "desc": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
         "location": "Albuquerque, New Mexico",
         "landmark": "Space Needle",
-        "link": "https://2025.naacl.org/"
+        "link": "https://2025.naacl.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2025",
@@ -177,7 +196,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Detroit, United States",
         "landmark": "",
-        "link": "https://aamas2025.org/"
+        "link": "https://aamas2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CVPR 2025",
@@ -186,7 +206,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Nashville, Tennessee",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "ESANN 2025",
@@ -195,7 +216,8 @@ const conferences = [
         "desc": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
         "location": "Bruges, Belgium",
         "landmark": "",
-        "link": "https://www.esann.org/"
+        "link": "https://www.esann.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CPAL 2025",
@@ -204,7 +226,8 @@ const conferences = [
         "desc": "The Conference on Parsimony and Learning",
         "location": "Stanford, USA",
         "landmark": "",
-        "link": "https://cpal.cc/"
+        "link": "https://cpal.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2025",
@@ -213,7 +236,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Philadelphia, Pennsylvania",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-25/"
+        "link": "https://aaai.org/conference/aaai/aaai-25/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "AAAI 2025",
@@ -222,7 +246,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Philadelphia, Pennsylvania",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-25/"
+        "link": "https://aaai.org/conference/aaai/aaai-25/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "CEC 2025",
@@ -231,7 +256,8 @@ const conferences = [
         "desc": "IEEE Congress on Evolutionary Computation",
         "location": "Hangzhou, China",
         "landmark": "",
-        "link": "https://www.cec2025.org/"
+        "link": "https://www.cec2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2025",
@@ -240,7 +266,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://s2025.siggraph.org/"
+        "link": "https://s2025.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2025",
@@ -249,7 +276,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Montreal, Canada",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2025.ijcai.org/"
+        "link": "https://2025.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "RSS 2025",
@@ -258,7 +286,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Los Angeles, USA",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2025",
@@ -267,7 +296,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://s2025.siggraph.org/"
+        "link": "https://s2025.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -276,7 +306,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "IJCAI 2025",
@@ -285,7 +316,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Montreal, Canada",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2025.ijcai.org/"
+        "link": "https://2025.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "RSS 2025",
@@ -294,7 +326,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Los Angeles, USA",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -303,7 +336,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "IJCNN 2025",
@@ -312,7 +346,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Rome, Italy",
         "landmark": "",
-        "link": "https://2025.ijcnn.org/"
+        "link": "https://2025.ijcnn.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2025",
@@ -321,7 +356,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Toronto, Canada",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2025.kdd.org/"
+        "link": "https://kdd2025.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "SGP 2025",
@@ -330,7 +366,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "COLT 2025",
@@ -339,7 +376,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "Lyon, France",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2025/"
+        "link": "https://learningtheory.org/colt2025/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "SGP 2025",
@@ -348,7 +386,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2025",
@@ -357,7 +396,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Toronto, Canada",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2025.kdd.org/"
+        "link": "https://kdd2025.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "UAI 2025",
@@ -366,7 +406,8 @@ const conferences = [
         "desc": "Conference on Uncertainty in Artificial Intelligence",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Rijksmuseum",
-        "link": "https://www.auai.org/uai2025/"
+        "link": "https://www.auai.org/uai2025/",
+        "acceptance_rates": "'25: 30.7% | '24: 26.9% | '23: 31.2%"
     },
     {
         "name": "MathAI 2025",
@@ -375,7 +416,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "ACL 2025",
@@ -384,7 +426,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Vienna, Austria",
         "landmark": "Balboa Park",
-        "link": "https://2025.aclweb.org/"
+        "link": "https://2025.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "MathAI 2025",
@@ -393,7 +436,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "RLC 2025",
@@ -402,7 +446,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Edmonton, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "CoLLAs 2025",
@@ -411,7 +456,8 @@ const conferences = [
         "desc": "Conference on Lifelong Learning Agents",
         "location": "Philadelphia, USA",
         "landmark": "",
-        "link": "https://lifelong-ml.cc"
+        "link": "https://lifelong-ml.cc",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2025",
@@ -420,7 +466,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Wuhan, China",
         "landmark": "",
-        "link": "https://www.icdar2025.com/home"
+        "link": "https://www.icdar2025.com/home",
+        "acceptance_rates": ""
     },
     {
         "name": "RLC 2025",
@@ -429,7 +476,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Edmonton, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2025",
@@ -438,7 +486,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Hangzhou, China",
         "landmark": "Tokyo Tower",
-        "link": "http://www.iros25.org/"
+        "link": "http://www.iros25.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CoLLAs 2025",
@@ -447,7 +496,8 @@ const conferences = [
         "desc": "Conference on Lifelong Learning Agents",
         "location": "Philadelphia, USA",
         "landmark": "",
-        "link": "https://lifelong-ml.cc"
+        "link": "https://lifelong-ml.cc",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -456,7 +506,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "ECML PKDD 2025",
@@ -465,7 +516,8 @@ const conferences = [
         "desc": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
         "location": "Porto, Portugal",
         "landmark": "",
-        "link": "https://ecmlpkdd.org/2025/"
+        "link": "https://ecmlpkdd.org/2025/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -474,7 +526,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "MathAI 2025",
@@ -483,7 +536,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "CoNLL 2025",
@@ -492,7 +546,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECML PKDD 2025",
@@ -501,7 +556,8 @@ const conferences = [
         "desc": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
         "location": "Porto, Portugal",
         "landmark": "",
-        "link": "https://ecmlpkdd.org/2025/"
+        "link": "https://ecmlpkdd.org/2025/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2025",
@@ -510,7 +566,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Wuhan, China",
         "landmark": "",
-        "link": "https://www.icdar2025.com/home"
+        "link": "https://www.icdar2025.com/home",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -519,7 +576,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2025",
@@ -528,7 +586,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Wuhan, China",
         "landmark": "",
-        "link": "https://www.icdar2025.com/home"
+        "link": "https://www.icdar2025.com/home",
+        "acceptance_rates": ""
     },
     {
         "name": "KSEM 2025",
@@ -537,7 +596,8 @@ const conferences = [
         "desc": "International Conference on Knowledge Science, Engineering and Management",
         "location": "Macao, China",
         "landmark": "",
-        "link": "https://ksem2025.scimeeting.cn/"
+        "link": "https://ksem2025.scimeeting.cn/",
+        "acceptance_rates": ""
     },
     {
         "name": "COLM 2025",
@@ -546,7 +606,8 @@ const conferences = [
         "desc": "Conference on Language Modeling",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://colmweb.org/cfp.html"
+        "link": "https://colmweb.org/cfp.html",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -555,7 +616,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "COLM 2025",
@@ -564,7 +626,8 @@ const conferences = [
         "desc": "Conference on Language Modeling",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://colmweb.org/cfp.html"
+        "link": "https://colmweb.org/cfp.html",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -573,7 +636,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICANN 2025",
@@ -582,7 +646,8 @@ const conferences = [
         "desc": "International Conference on Artificial Neural Networks",
         "location": "Kaunas, Lithuania",
         "landmark": "",
-        "link": "https://e-nns.org/icann2025/"
+        "link": "https://e-nns.org/icann2025/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -591,7 +656,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "IJCNN 2025",
@@ -600,7 +666,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Rome, Italy",
         "landmark": "",
-        "link": "https://2025.ijcnn.org/"
+        "link": "https://2025.ijcnn.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ACM MM 2025",
@@ -609,7 +676,8 @@ const conferences = [
         "desc": "ACM Multimedia",
         "location": "Dublin, Ireland",
         "landmark": "",
-        "link": "https://acmmm2025.org/"
+        "link": "https://acmmm2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2025",
@@ -618,7 +686,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Toronto, Canada",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2025.kdd.org/"
+        "link": "https://kdd2025.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "SGP 2025",
@@ -627,7 +696,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -636,7 +706,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -645,7 +716,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ACM MM 2025",
@@ -654,7 +726,8 @@ const conferences = [
         "desc": "ACM Multimedia",
         "location": "Dublin, Ireland",
         "landmark": "",
-        "link": "https://acmmm2025.org/"
+        "link": "https://acmmm2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2025",
@@ -663,7 +736,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Toronto, Canada",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2025.kdd.org/"
+        "link": "https://kdd2025.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "ACL 2025",
@@ -672,7 +746,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Vienna, Austria",
         "landmark": "Balboa Park",
-        "link": "https://2025.aclweb.org/"
+        "link": "https://2025.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "IJCAI 2025",
@@ -681,7 +756,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Montreal, Canada",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2025.ijcai.org/"
+        "link": "https://2025.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "ECAI 2025",
@@ -690,7 +766,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "CoRL 2025",
@@ -699,7 +776,8 @@ const conferences = [
         "desc": "The Conference on Robot Learning",
         "location": "Seoul, South Korea",
         "landmark": "",
-        "link": "https://www.corl.org/"
+        "link": "https://www.corl.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -708,7 +786,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "IJCNN 2025",
@@ -717,7 +796,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Rome, Italy",
         "landmark": "",
-        "link": "https://2025.ijcnn.org/"
+        "link": "https://2025.ijcnn.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2025",
@@ -726,7 +806,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -735,7 +816,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "RLC 2025",
@@ -744,7 +826,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Edmonton, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -753,7 +836,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "NeurIPS 2025",
@@ -762,7 +846,8 @@ const conferences = [
         "desc": "Conference on Neural Information Processing Systems",
         "location": "San Diego, USA",
         "landmark": "Convention Center",
-        "link": "https://neurips.cc/"
+        "link": "https://neurips.cc/",
+        "acceptance_rates": "'25: 24.5% | '24: 25.8%"
     },
     {
         "name": "ACL 2025",
@@ -771,7 +856,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Vienna, Austria",
         "landmark": "Balboa Park",
-        "link": "https://2025.aclweb.org/"
+        "link": "https://2025.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "NeurIPS 2025",
@@ -780,7 +866,8 @@ const conferences = [
         "desc": "Conference on Neural Information Processing Systems",
         "location": "San Diego, USA",
         "landmark": "Convention Center",
-        "link": "https://neurips.cc/"
+        "link": "https://neurips.cc/",
+        "acceptance_rates": "'25: 24.5% | '24: 25.8%"
     },
     {
         "name": "CIKM 2025",
@@ -789,7 +876,8 @@ const conferences = [
         "desc": "Conference on Information and Knowledge Management",
         "location": "Seoul, South Korea",
         "landmark": "",
-        "link": "https://cikm2025.org/"
+        "link": "https://cikm2025.org/",
+        "acceptance_rates": "'21: 21.7% | '20: 21.0% | '19: 19.4%"
     },
     {
         "name": "SGP 2025",
@@ -798,7 +886,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -807,7 +896,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "KDD 2025",
@@ -816,7 +906,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Toronto, Canada",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2025.kdd.org/"
+        "link": "https://kdd2025.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "NeurIPS 2025",
@@ -825,7 +916,8 @@ const conferences = [
         "desc": "Conference on Neural Information Processing Systems",
         "location": "San Diego, USA",
         "landmark": "Convention Center",
-        "link": "https://neurips.cc/"
+        "link": "https://neurips.cc/",
+        "acceptance_rates": "'25: 24.5% | '24: 25.8%"
     },
     {
         "name": "CIKM 2025",
@@ -834,7 +926,8 @@ const conferences = [
         "desc": "Conference on Information and Knowledge Management",
         "location": "Seoul, South Korea",
         "landmark": "",
-        "link": "https://cikm2025.org/"
+        "link": "https://cikm2025.org/",
+        "acceptance_rates": "'21: 21.7% | '20: 21.0% | '19: 19.4%"
     },
     {
         "name": "CoNLL 2025",
@@ -843,7 +936,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -852,7 +946,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ACL 2025",
@@ -861,7 +956,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Vienna, Austria",
         "landmark": "Balboa Park",
-        "link": "https://2025.aclweb.org/"
+        "link": "https://2025.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "KSEM 2025",
@@ -870,7 +966,8 @@ const conferences = [
         "desc": "International Conference on Knowledge Science, Engineering and Management",
         "location": "Macao, China",
         "landmark": "",
-        "link": "https://ksem2025.scimeeting.cn/"
+        "link": "https://ksem2025.scimeeting.cn/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2025",
@@ -879,7 +976,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bilbao, Spain",
         "landmark": "",
-        "link": "https://sgp2025.my.canva.site/"
+        "link": "https://sgp2025.my.canva.site/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2025",
@@ -888,7 +986,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Wuhan, China",
         "landmark": "",
-        "link": "https://www.icdar2025.com/home"
+        "link": "https://www.icdar2025.com/home",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDM 2025",
@@ -897,7 +996,8 @@ const conferences = [
         "desc": "International Conference on Data Mining",
         "location": "Washington DC, USA",
         "landmark": "",
-        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html"
+        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html",
+        "acceptance_rates": "'21: 9.9% | '20: 9.8% | '19: 9.1%"
     },
     {
         "name": "ACM MM 2025",
@@ -906,7 +1006,8 @@ const conferences = [
         "desc": "ACM Multimedia",
         "location": "Dublin, Ireland",
         "landmark": "",
-        "link": "https://acmmm2025.org/"
+        "link": "https://acmmm2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2025",
@@ -915,7 +1016,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Vancouver, Canada",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2025"
+        "link": "https://icml.cc/Conferences/2025",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "KSEM 2025",
@@ -924,7 +1026,8 @@ const conferences = [
         "desc": "International Conference on Knowledge Science, Engineering and Management",
         "location": "Macao, China",
         "landmark": "",
-        "link": "https://ksem2025.scimeeting.cn/"
+        "link": "https://ksem2025.scimeeting.cn/",
+        "acceptance_rates": ""
     },
     {
         "name": "CoNLL 2025",
@@ -933,7 +1036,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ACM MM 2025",
@@ -942,7 +1046,8 @@ const conferences = [
         "desc": "ACM Multimedia",
         "location": "Dublin, Ireland",
         "landmark": "",
-        "link": "https://acmmm2025.org/"
+        "link": "https://acmmm2025.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICCV 2025",
@@ -951,7 +1056,8 @@ const conferences = [
         "desc": "IEEE International Conference on Computer Vision",
         "location": "Honolulu, Hawaii",
         "landmark": "Eiffel Tower",
-        "link": "https://iccv.thecvf.com/Conferences/2025"
+        "link": "https://iccv.thecvf.com/Conferences/2025",
+        "acceptance_rates": "'25: 24.2% | '19: 25.0% | '17: 29.0%"
     },
     {
         "name": "ECAI 2025",
@@ -960,7 +1066,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2025",
@@ -969,7 +1076,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2025",
@@ -978,7 +1086,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Wuhan, China",
         "landmark": "",
-        "link": "https://www.icdar2025.com/home"
+        "link": "https://www.icdar2025.com/home",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2025",
@@ -987,7 +1096,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Hangzhou, China",
         "landmark": "Tokyo Tower",
-        "link": "http://www.iros25.org/"
+        "link": "http://www.iros25.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "EMNLP (Industry Track) 2025",
@@ -996,7 +1106,8 @@ const conferences = [
         "desc": "The annual Conference on Empirical Methods in Natural Language Processing (Industry Track)",
         "location": "Suzhou, China",
         "landmark": "",
-        "link": "https://2025.emnlp.org/"
+        "link": "https://2025.emnlp.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "EMNLP (System Demonstrations Track) 2025",
@@ -1005,7 +1116,8 @@ const conferences = [
         "desc": "The annual Conference on Empirical Methods in Natural Language Processing (System Demonstrations Track)",
         "location": "Suzhou, China",
         "landmark": "",
-        "link": "https://2025.emnlp.org/"
+        "link": "https://2025.emnlp.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2025",
@@ -1014,7 +1126,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1023,7 +1136,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1032,7 +1146,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1041,7 +1156,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2026",
@@ -1050,7 +1166,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "IJCNLP & AACL 2025",
@@ -1059,7 +1176,8 @@ const conferences = [
         "desc": "International Joint Conference on Natural Language Processing & Asia-Pacific Chapter of the Association for Computational Linguistics",
         "location": "Mumbai, India",
         "landmark": "",
-        "link": "https://2025.aaclnet.org/"
+        "link": "https://2025.aaclnet.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2025",
@@ -1068,7 +1186,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Hangzhou, China",
         "landmark": "Tokyo Tower",
-        "link": "http://www.iros25.org/"
+        "link": "http://www.iros25.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2026",
@@ -1077,7 +1196,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "CIKM 2025",
@@ -1086,7 +1206,8 @@ const conferences = [
         "desc": "Conference on Information and Knowledge Management",
         "location": "Seoul, South Korea",
         "landmark": "",
-        "link": "https://cikm2025.org/"
+        "link": "https://cikm2025.org/",
+        "acceptance_rates": "'21: 21.7% | '20: 21.0% | '19: 19.4%"
     },
     {
         "name": "AAAI 2026",
@@ -1095,7 +1216,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "WSDM 2026",
@@ -1104,7 +1226,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "WSDM 2026",
@@ -1113,7 +1236,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "ICOMP 2025",
@@ -1122,7 +1246,8 @@ const conferences = [
         "desc": "International Conference on Computational Optimization",
         "location": "Abu Dhabi, UAE",
         "landmark": "",
-        "link": "https://icomp.cc/"
+        "link": "https://icomp.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICOMP 2025",
@@ -1131,7 +1256,8 @@ const conferences = [
         "desc": "International Conference on Computational Optimization",
         "location": "Abu Dhabi, UAE",
         "landmark": "",
-        "link": "https://icomp.cc/"
+        "link": "https://icomp.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDM 2025",
@@ -1140,7 +1266,8 @@ const conferences = [
         "desc": "International Conference on Data Mining",
         "location": "Washington DC, USA",
         "landmark": "",
-        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html"
+        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html",
+        "acceptance_rates": "'21: 9.9% | '20: 9.8% | '19: 9.1%"
     },
     {
         "name": "ECAI 2025",
@@ -1149,7 +1276,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "CIKM 2025",
@@ -1158,7 +1286,8 @@ const conferences = [
         "desc": "Conference on Information and Knowledge Management",
         "location": "Seoul, South Korea",
         "landmark": "",
-        "link": "https://cikm2025.org/"
+        "link": "https://cikm2025.org/",
+        "acceptance_rates": "'21: 21.7% | '20: 21.0% | '19: 19.4%"
     },
     {
         "name": "ECAI 2025",
@@ -1167,7 +1296,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bologna, Italy",
         "landmark": "",
-        "link": "https://ecai2025.org/deadlines/"
+        "link": "https://ecai2025.org/deadlines/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHI 2026",
@@ -1176,7 +1306,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://chi2026.acm.org/"
+        "link": "https://chi2026.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1185,7 +1316,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHI 2026",
@@ -1194,7 +1326,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://chi2026.acm.org/"
+        "link": "https://chi2026.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1203,7 +1336,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2026",
@@ -1212,7 +1346,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "ICRA 2026",
@@ -1221,7 +1356,8 @@ const conferences = [
         "desc": "International Conference on Robotics and Automation",
         "location": "Vienna, Austria",
         "landmark": "London Eye",
-        "link": "https://2026.ieee-icra.org/"
+        "link": "https://2026.ieee-icra.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICASSP 2025",
@@ -1230,7 +1366,8 @@ const conferences = [
         "desc": "International Conference on Acoustics, Speech and Signal Processing",
         "location": "Hyderabad, India",
         "landmark": "",
-        "link": "https://2025.ieeeicassp.org/"
+        "link": "https://2025.ieeeicassp.org/",
+        "acceptance_rates": "'24: 45.0% | '23: 45.1% | '22: 45.0%"
     },
     {
         "name": "ICASSP 2026",
@@ -1239,7 +1376,8 @@ const conferences = [
         "desc": "International Conference on Acoustics, Speech and Signal Processing",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://2026.ieeeicassp.org"
+        "link": "https://2026.ieeeicassp.org",
+        "acceptance_rates": "'24: 45.0% | '23: 45.1% | '22: 45.0%"
     },
     {
         "name": "WSDM 2026",
@@ -1248,7 +1386,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "NeurIPS 2025",
@@ -1257,7 +1396,8 @@ const conferences = [
         "desc": "Conference on Neural Information Processing Systems",
         "location": "San Diego, USA",
         "landmark": "Convention Center",
-        "link": "https://neurips.cc/"
+        "link": "https://neurips.cc/",
+        "acceptance_rates": "'25: 24.5% | '24: 25.8%"
     },
     {
         "name": "ICLR 2026",
@@ -1266,7 +1406,8 @@ const conferences = [
         "desc": "The Fourteenth International Conference on Learning Representations",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2026"
+        "link": "https://iclr.cc/Conferences/2026",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "WACV 2026",
@@ -1275,7 +1416,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1284,7 +1426,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1293,7 +1436,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICOMP 2025",
@@ -1302,7 +1446,8 @@ const conferences = [
         "desc": "International Conference on Computational Optimization",
         "location": "Abu Dhabi, UAE",
         "landmark": "",
-        "link": "https://icomp.cc/"
+        "link": "https://icomp.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICLR 2026",
@@ -1311,7 +1456,8 @@ const conferences = [
         "desc": "The Fourteenth International Conference on Learning Representations",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2026"
+        "link": "https://iclr.cc/Conferences/2026",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "WSDM 2026",
@@ -1320,7 +1466,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "AISTATS 2026",
@@ -1329,7 +1476,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Tangier, Morocco",
         "landmark": "Caves of Hercules",
-        "link": "https://virtual.aistats.org/Conferences/2026"
+        "link": "https://virtual.aistats.org/Conferences/2026",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "FG 2026",
@@ -1338,7 +1486,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDM 2025",
@@ -1347,7 +1496,8 @@ const conferences = [
         "desc": "International Conference on Data Mining",
         "location": "Washington DC, USA",
         "landmark": "",
-        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html"
+        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html",
+        "acceptance_rates": "'21: 9.9% | '20: 9.8% | '19: 9.1%"
     },
     {
         "name": "WWW 2026",
@@ -1356,7 +1506,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2026",
@@ -1365,7 +1516,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2026",
@@ -1374,7 +1526,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Tangier, Morocco",
         "landmark": "Caves of Hercules",
-        "link": "https://virtual.aistats.org/Conferences/2026"
+        "link": "https://virtual.aistats.org/Conferences/2026",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "ALT 2026",
@@ -1383,7 +1536,8 @@ const conferences = [
         "desc": "International Conference on Algorithmic Learning Theory",
         "location": "Toronto, Canada",
         "landmark": "",
-        "link": "https://algorithmiclearningtheory.org/alt2026/"
+        "link": "https://algorithmiclearningtheory.org/alt2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IUI 2026",
@@ -1392,7 +1546,8 @@ const conferences = [
         "desc": "ACM Conference on Intelligent User Interfaces",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://iui.acm.org/2026/"
+        "link": "https://iui.acm.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -1401,7 +1556,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2026",
@@ -1410,7 +1566,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "WWW 2026",
@@ -1419,7 +1576,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2026",
@@ -1428,7 +1586,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2026",
@@ -1437,7 +1596,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Tangier, Morocco",
         "landmark": "Caves of Hercules",
-        "link": "https://virtual.aistats.org/Conferences/2026"
+        "link": "https://virtual.aistats.org/Conferences/2026",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "IUI 2026",
@@ -1446,7 +1606,8 @@ const conferences = [
         "desc": "ACM Conference on Intelligent User Interfaces",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://iui.acm.org/2026/"
+        "link": "https://iui.acm.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAAI 2026",
@@ -1455,7 +1616,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "NeurIPS 2025",
@@ -1464,7 +1626,8 @@ const conferences = [
         "desc": "Conference on Neural Information Processing Systems",
         "location": "San Diego, USA",
         "landmark": "Convention Center",
-        "link": "https://neurips.cc/"
+        "link": "https://neurips.cc/",
+        "acceptance_rates": "'25: 24.5% | '24: 25.8%"
     },
     {
         "name": "WSDM 2026",
@@ -1473,7 +1636,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "LREC 2026",
@@ -1482,7 +1646,8 @@ const conferences = [
         "desc": "Language Resources and Evaluation Conference",
         "location": "Palma, Mallorca, Spain",
         "landmark": "",
-        "link": "https://lrec2026.info/"
+        "link": "https://lrec2026.info/",
+        "acceptance_rates": ""
     },
     {
         "name": "NLBSE 2026",
@@ -1491,7 +1656,8 @@ const conferences = [
         "desc": "The 5th International Workshop on Natural Language-based Software Engineering",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "",
-        "link": "https://nlbse2026.github.io/"
+        "link": "https://nlbse2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHI 2026",
@@ -1500,7 +1666,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://chi2026.acm.org/"
+        "link": "https://chi2026.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1509,7 +1676,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1518,7 +1686,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "CVPR 2026",
@@ -1527,7 +1696,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "AAAI 2026",
@@ -1536,7 +1706,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "ICLR 2026",
@@ -1545,7 +1716,8 @@ const conferences = [
         "desc": "The Fourteenth International Conference on Learning Representations",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2026"
+        "link": "https://iclr.cc/Conferences/2026",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "AAAI 2026",
@@ -1554,7 +1726,8 @@ const conferences = [
         "desc": "AAAI Conference on Artificial Intelligence",
         "location": "Singapore, Singapore",
         "landmark": "Marina Bay Sands",
-        "link": "https://aaai.org/conference/aaai/aaai-26/"
+        "link": "https://aaai.org/conference/aaai/aaai-26/",
+        "acceptance_rates": "'25: 23.4% | '24: 23.75% | '23: 19.6%"
     },
     {
         "name": "CVPR 2026",
@@ -1563,7 +1736,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "ALT 2026",
@@ -1572,7 +1746,8 @@ const conferences = [
         "desc": "International Conference on Algorithmic Learning Theory",
         "location": "Toronto, Canada",
         "landmark": "",
-        "link": "https://algorithmiclearningtheory.org/alt2026/"
+        "link": "https://algorithmiclearningtheory.org/alt2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ESANN 2026",
@@ -1581,7 +1756,8 @@ const conferences = [
         "desc": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
         "location": "Bruges, Belgium",
         "landmark": "",
-        "link": "https://www.esann.org/"
+        "link": "https://www.esann.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CVPR 2026",
@@ -1590,7 +1766,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "AAMAS 2026",
@@ -1599,7 +1776,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ALT 2026",
@@ -1608,7 +1786,8 @@ const conferences = [
         "desc": "International Conference on Algorithmic Learning Theory",
         "location": "Toronto, Canada",
         "landmark": "",
-        "link": "https://algorithmiclearningtheory.org/alt2026/"
+        "link": "https://algorithmiclearningtheory.org/alt2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "WWW 2026",
@@ -1617,7 +1796,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2026",
@@ -1626,7 +1806,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "WSDM 2026",
@@ -1635,7 +1816,8 @@ const conferences = [
         "desc": "ACM International Conference on Web Search and Data Mining",
         "location": "Boise, United States",
         "landmark": "",
-        "link": "https://wsdm-conference.org/2026/"
+        "link": "https://wsdm-conference.org/2026/",
+        "acceptance_rates": "'23: 17.8% | '22: 15.8% | '21: 18.6%"
     },
     {
         "name": "NLBSE 2026",
@@ -1644,7 +1826,8 @@ const conferences = [
         "desc": "The 5th International Workshop on Natural Language-based Software Engineering",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "",
-        "link": "https://nlbse2026.github.io/"
+        "link": "https://nlbse2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "WWW 2026",
@@ -1653,7 +1836,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICLR 2026",
@@ -1662,7 +1846,8 @@ const conferences = [
         "desc": "The Fourteenth International Conference on Learning Representations",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2026"
+        "link": "https://iclr.cc/Conferences/2026",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "CHI 2026",
@@ -1671,7 +1856,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://chi2026.acm.org/"
+        "link": "https://chi2026.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CPAL 2026",
@@ -1680,7 +1866,8 @@ const conferences = [
         "desc": "The Conference on Parsimony and Learning",
         "location": "T\u00fcbingen, Germany",
         "landmark": "",
-        "link": "https://cpal.cc/"
+        "link": "https://cpal.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -1689,7 +1876,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CPAL 2026",
@@ -1698,7 +1886,8 @@ const conferences = [
         "desc": "The Conference on Parsimony and Learning",
         "location": "T\u00fcbingen, Germany",
         "landmark": "",
-        "link": "https://cpal.cc/"
+        "link": "https://cpal.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "IUI 2026",
@@ -1707,7 +1896,8 @@ const conferences = [
         "desc": "ACM Conference on Intelligent User Interfaces",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://iui.acm.org/2026/"
+        "link": "https://iui.acm.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "CPAL 2026",
@@ -1716,7 +1906,8 @@ const conferences = [
         "desc": "The Conference on Parsimony and Learning",
         "location": "T\u00fcbingen, Germany",
         "landmark": "",
-        "link": "https://cpal.cc/"
+        "link": "https://cpal.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "ALT 2026",
@@ -1725,7 +1916,8 @@ const conferences = [
         "desc": "International Conference on Algorithmic Learning Theory",
         "location": "Toronto, Canada",
         "landmark": "",
-        "link": "https://algorithmiclearningtheory.org/alt2026/"
+        "link": "https://algorithmiclearningtheory.org/alt2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2026",
@@ -1734,7 +1926,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ACL 2026",
@@ -1743,7 +1936,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "San Diego, USA",
         "landmark": "Balboa Park",
-        "link": "https://2026.aclweb.org/"
+        "link": "https://2026.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "FAccT 2026",
@@ -1752,7 +1946,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -1761,7 +1956,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "WACV 2026",
@@ -1770,7 +1966,8 @@ const conferences = [
         "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
         "location": "Tucson, Arizona, USA",
         "landmark": "",
-        "link": "https://wacv.thecvf.com/"
+        "link": "https://wacv.thecvf.com/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2026",
@@ -1779,7 +1976,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -1788,7 +1986,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -1797,7 +1996,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -1806,7 +2006,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "FAccT 2026",
@@ -1815,7 +2016,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "WWW 2026",
@@ -1824,7 +2026,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -1833,7 +2036,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHI 2026",
@@ -1842,7 +2046,8 @@ const conferences = [
         "desc": "The ACM Conference on Human Factors in Computing Systems",
         "location": "Barcelona, Spain",
         "landmark": "",
-        "link": "https://chi2026.acm.org/"
+        "link": "https://chi2026.acm.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -1851,7 +2056,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGIR 2026",
@@ -1860,7 +2066,8 @@ const conferences = [
         "desc": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
         "location": "Melbourne, Australia",
         "landmark": "",
-        "link": "https://sigir2026.org/en-AU"
+        "link": "https://sigir2026.org/en-AU",
+        "acceptance_rates": "'22: 20.3% | '21: 21.0% | '20: 26.5%"
     },
     {
         "name": "ECAI 2026",
@@ -1869,7 +2076,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -1878,7 +2086,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -1887,7 +2096,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2026",
@@ -1896,7 +2106,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Tangier, Morocco",
         "landmark": "Caves of Hercules",
-        "link": "https://virtual.aistats.org/Conferences/2026"
+        "link": "https://virtual.aistats.org/Conferences/2026",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "CVPR 2026",
@@ -1905,7 +2116,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "CVPR 2026",
@@ -1914,7 +2126,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "ICLR 2026",
@@ -1923,7 +2136,8 @@ const conferences = [
         "desc": "The Fourteenth International Conference on Learning Representations",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "Christ the Redeemer",
-        "link": "https://iclr.cc/Conferences/2026"
+        "link": "https://iclr.cc/Conferences/2026",
+        "acceptance_rates": "'25: 32.1% | '24: 30.8% | '23: 32.0%"
     },
     {
         "name": "SIGIR 2026",
@@ -1932,7 +2146,8 @@ const conferences = [
         "desc": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
         "location": "Melbourne, Australia",
         "landmark": "",
-        "link": "https://sigir2026.org/en-AU"
+        "link": "https://sigir2026.org/en-AU",
+        "acceptance_rates": "'22: 20.3% | '21: 21.0% | '20: 26.5%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -1941,7 +2156,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ESANN 2026",
@@ -1950,7 +2166,8 @@ const conferences = [
         "desc": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
         "location": "Bruges, Belgium",
         "landmark": "",
-        "link": "https://www.esann.org/"
+        "link": "https://www.esann.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2026",
@@ -1959,7 +2176,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Seoul, South Korea",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2026/CallForPapers"
+        "link": "https://icml.cc/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "IUI 2026",
@@ -1968,7 +2186,8 @@ const conferences = [
         "desc": "ACM Conference on Intelligent User Interfaces",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://iui.acm.org/2026/"
+        "link": "https://iui.acm.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IUI 2026",
@@ -1977,7 +2196,8 @@ const conferences = [
         "desc": "ACM Conference on Intelligent User Interfaces",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://iui.acm.org/2026/"
+        "link": "https://iui.acm.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -1986,7 +2206,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "BIS 2026",
@@ -1995,7 +2216,8 @@ const conferences = [
         "desc": "International Conference on Business Information Systems",
         "location": "Prague, Czech Republic",
         "landmark": "",
-        "link": "https://bisconf.org/2026"
+        "link": "https://bisconf.org/2026",
+        "acceptance_rates": ""
     },
     {
         "name": "WWW 2026",
@@ -2004,7 +2226,8 @@ const conferences = [
         "desc": "The Web Conference",
         "location": "Dubai, UAE",
         "landmark": "",
-        "link": "https://www2026.thewebconf.org/"
+        "link": "https://www2026.thewebconf.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "NLBSE 2026",
@@ -2013,7 +2236,8 @@ const conferences = [
         "desc": "The 5th International Workshop on Natural Language-based Software Engineering",
         "location": "Rio de Janeiro, Brazil",
         "landmark": "",
-        "link": "https://nlbse2026.github.io/"
+        "link": "https://nlbse2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2022,7 +2246,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2031,7 +2256,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICML 2026",
@@ -2040,7 +2266,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Seoul, South Korea",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2026/CallForPapers"
+        "link": "https://icml.cc/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "CVPR 2026",
@@ -2049,7 +2276,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "RSS 2026",
@@ -2058,7 +2286,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "AISTATS 2026",
@@ -2067,7 +2296,8 @@ const conferences = [
         "desc": "International Conference on Artificial Intelligence and Statistics",
         "location": "Tangier, Morocco",
         "landmark": "Caves of Hercules",
-        "link": "https://virtual.aistats.org/Conferences/2026"
+        "link": "https://virtual.aistats.org/Conferences/2026",
+        "acceptance_rates": "'25: 31.3% | '24: 27.6% | '23: 29.4%"
     },
     {
         "name": "CEC 2026",
@@ -2076,7 +2306,8 @@ const conferences = [
         "desc": "IEEE Congress on Evolutionary Computation",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCNN 2026",
@@ -2085,7 +2316,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2026",
@@ -2094,7 +2326,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Jeju, Korea",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2026.kdd.org/"
+        "link": "https://kdd2026.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "MathAI 2026",
@@ -2103,7 +2336,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2112,7 +2346,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2121,7 +2356,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHIL 2026",
@@ -2130,7 +2366,8 @@ const conferences = [
         "desc": "AHLI Conference on Health, Inference, and Learning",
         "location": "SEATTLE, USA",
         "landmark": "",
-        "link": "https://chil.ahli.cc/submit/call-for-papers/"
+        "link": "https://chil.ahli.cc/submit/call-for-papers/",
+        "acceptance_rates": ""
     },
     {
         "name": "COLT 2026",
@@ -2139,7 +2376,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "San Diego, United States",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2026/"
+        "link": "https://learningtheory.org/colt2026/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "Eurographics 2026",
@@ -2148,7 +2386,8 @@ const conferences = [
         "desc": "The 47th Annual Conference of the European Association for Computer Graphics",
         "location": "Aachen, Germany",
         "landmark": "",
-        "link": "https://eg2026.github.io/"
+        "link": "https://eg2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -2157,7 +2396,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2026",
@@ -2166,7 +2406,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Jeju, Korea",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2026.kdd.org/"
+        "link": "https://kdd2026.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2175,7 +2416,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2184,7 +2426,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "AAMAS 2026",
@@ -2193,7 +2436,8 @@ const conferences = [
         "desc": "International Conference on Autonomous Agents and Multiagent Systems",
         "location": "Paphos, Cyprus",
         "landmark": "",
-        "link": "https://cyprusconferences.org/aamas2026/"
+        "link": "https://cyprusconferences.org/aamas2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "MICCAI 2026",
@@ -2202,7 +2446,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -2211,7 +2456,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "LREC 2026",
@@ -2220,7 +2466,8 @@ const conferences = [
         "desc": "Language Resources and Evaluation Conference",
         "location": "Palma, Mallorca, Spain",
         "landmark": "",
-        "link": "https://lrec2026.info/"
+        "link": "https://lrec2026.info/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -2229,7 +2476,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "CoNLL 2026",
@@ -2238,7 +2486,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "San Diego, USA",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "MathAI 2026",
@@ -2247,7 +2496,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "CVPR 2026",
@@ -2256,7 +2506,8 @@ const conferences = [
         "desc": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
         "location": "Denver, USA",
         "landmark": "Red Rocks Amphitheatre",
-        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers"
+        "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 22.1% | '24: 23.6% | '23: 25.8%"
     },
     {
         "name": "Eurographics 2026",
@@ -2265,7 +2516,8 @@ const conferences = [
         "desc": "The 47th Annual Conference of the European Association for Computer Graphics",
         "location": "Aachen, Germany",
         "landmark": "",
-        "link": "https://eg2026.github.io/"
+        "link": "https://eg2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "FAccT 2026",
@@ -2274,7 +2526,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "Interspeech 2026",
@@ -2283,7 +2536,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "UAI 2026",
@@ -2292,7 +2546,8 @@ const conferences = [
         "desc": "Conference on Uncertainty in Artificial Intelligence",
         "location": "Amsterdam, Netherlands",
         "landmark": "Rijksmuseum",
-        "link": "https://www.auai.org/uai2026/"
+        "link": "https://www.auai.org/uai2026/",
+        "acceptance_rates": "'25: 30.7% | '24: 26.9% | '23: 31.2%"
     },
     {
         "name": "ECCV 2026",
@@ -2301,7 +2556,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "MICCAI 2026",
@@ -2310,7 +2566,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -2319,7 +2576,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "RLC 2026",
@@ -2328,7 +2586,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "FAccT 2026",
@@ -2337,7 +2596,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2026",
@@ -2346,7 +2606,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Pittsburgh, USA",
         "landmark": "Tokyo Tower",
-        "link": "https://2026.ieee-iros.org/"
+        "link": "https://2026.ieee-iros.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "BIS 2026",
@@ -2355,7 +2616,8 @@ const conferences = [
         "desc": "International Conference on Business Information Systems",
         "location": "Prague, Czech Republic",
         "landmark": "",
-        "link": "https://bisconf.org/2026"
+        "link": "https://bisconf.org/2026",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2026",
@@ -2364,7 +2626,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -2373,7 +2636,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "Interspeech 2026",
@@ -2382,7 +2646,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -2391,7 +2656,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "IROS 2026",
@@ -2400,7 +2666,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Pittsburgh, USA",
         "landmark": "Tokyo Tower",
-        "link": "https://2026.ieee-iros.org/"
+        "link": "https://2026.ieee-iros.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "RLC 2026",
@@ -2409,7 +2676,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "LREC 2026",
@@ -2418,7 +2686,8 @@ const conferences = [
         "desc": "Language Resources and Evaluation Conference",
         "location": "Palma, Mallorca, Spain",
         "landmark": "",
-        "link": "https://lrec2026.info/"
+        "link": "https://lrec2026.info/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHIL 2026",
@@ -2427,7 +2696,8 @@ const conferences = [
         "desc": "AHLI Conference on Health, Inference, and Learning",
         "location": "SEATTLE, USA",
         "landmark": "",
-        "link": "https://chil.ahli.cc/submit/call-for-papers/"
+        "link": "https://chil.ahli.cc/submit/call-for-papers/",
+        "acceptance_rates": ""
     },
     {
         "name": "MathAI 2026",
@@ -2436,7 +2706,8 @@ const conferences = [
         "desc": "The International Conference dedicated to mathematics in artificial intelligence",
         "location": "Sochi, Russia",
         "landmark": "",
-        "link": "https://mathai.club"
+        "link": "https://mathai.club",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -2445,7 +2716,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "ACL 2026",
@@ -2454,7 +2726,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "San Diego, USA",
         "landmark": "Balboa Park",
-        "link": "https://2026.aclweb.org/"
+        "link": "https://2026.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "CEC 2026",
@@ -2463,7 +2736,8 @@ const conferences = [
         "desc": "IEEE Congress on Evolutionary Computation",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCNN 2026",
@@ -2472,7 +2746,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICANN 2026",
@@ -2481,7 +2756,8 @@ const conferences = [
         "desc": "35th International Conference on Artificial Neural Networks",
         "location": "Padua, Italy",
         "landmark": "",
-        "link": "https://e-nns.org/icann2026/"
+        "link": "https://e-nns.org/icann2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICANN 2026",
@@ -2490,7 +2766,8 @@ const conferences = [
         "desc": "35th International Conference on Artificial Neural Networks",
         "location": "Padua, Italy",
         "landmark": "",
-        "link": "https://e-nns.org/icann2026/"
+        "link": "https://e-nns.org/icann2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2499,7 +2776,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2508,7 +2786,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CHIL 2026",
@@ -2517,7 +2796,8 @@ const conferences = [
         "desc": "AHLI Conference on Health, Inference, and Learning",
         "location": "SEATTLE, USA",
         "landmark": "",
-        "link": "https://chil.ahli.cc/submit/call-for-papers/"
+        "link": "https://chil.ahli.cc/submit/call-for-papers/",
+        "acceptance_rates": ""
     },
     {
         "name": "BIS 2026",
@@ -2526,7 +2806,8 @@ const conferences = [
         "desc": "International Conference on Business Information Systems",
         "location": "Prague, Czech Republic",
         "landmark": "",
-        "link": "https://bisconf.org/2026"
+        "link": "https://bisconf.org/2026",
+        "acceptance_rates": ""
     },
     {
         "name": "COLM 2026",
@@ -2535,7 +2816,8 @@ const conferences = [
         "desc": "Conference on Language Modeling",
         "location": "San Francisco, USA",
         "landmark": "",
-        "link": "https://colmweb.org/"
+        "link": "https://colmweb.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2544,7 +2826,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -2553,7 +2836,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -2562,7 +2846,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "COLM 2026",
@@ -2571,7 +2856,8 @@ const conferences = [
         "desc": "Conference on Language Modeling",
         "location": "San Francisco, USA",
         "landmark": "",
-        "link": "https://colmweb.org/"
+        "link": "https://colmweb.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -2580,7 +2866,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2589,7 +2876,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGIR 2026",
@@ -2598,7 +2886,8 @@ const conferences = [
         "desc": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
         "location": "Melbourne, Australia",
         "landmark": "",
-        "link": "https://sigir2026.org/en-AU"
+        "link": "https://sigir2026.org/en-AU",
+        "acceptance_rates": "'22: 20.3% | '21: 21.0% | '20: 26.5%"
     },
     {
         "name": "COLT 2026",
@@ -2607,7 +2896,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "San Diego, United States",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2026/"
+        "link": "https://learningtheory.org/colt2026/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "Eurographics 2026",
@@ -2616,7 +2906,8 @@ const conferences = [
         "desc": "The 47th Annual Conference of the European Association for Computer Graphics",
         "location": "Aachen, Germany",
         "landmark": "",
-        "link": "https://eg2026.github.io/"
+        "link": "https://eg2026.github.io/",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -2625,7 +2916,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ACL 2026",
@@ -2634,7 +2926,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "San Diego, USA",
         "landmark": "Balboa Park",
-        "link": "https://2026.aclweb.org/"
+        "link": "https://2026.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "KDD 2026",
@@ -2643,7 +2936,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Jeju, Korea",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2026.kdd.org/"
+        "link": "https://kdd2026.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "IJCAI 2026",
@@ -2652,7 +2946,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2661,7 +2956,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2670,7 +2966,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2026",
@@ -2679,7 +2976,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "FAccT 2026",
@@ -2688,7 +2986,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "CHIL 2026",
@@ -2697,7 +2996,8 @@ const conferences = [
         "desc": "AHLI Conference on Health, Inference, and Learning",
         "location": "SEATTLE, USA",
         "landmark": "",
-        "link": "https://chil.ahli.cc/submit/call-for-papers/"
+        "link": "https://chil.ahli.cc/submit/call-for-papers/",
+        "acceptance_rates": ""
     },
     {
         "name": "COLT 2026",
@@ -2706,7 +3006,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "San Diego, United States",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2026/"
+        "link": "https://learningtheory.org/colt2026/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "ECAI 2026",
@@ -2715,7 +3016,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -2724,7 +3026,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "SGP 2026",
@@ -2733,7 +3036,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SGP 2026",
@@ -2742,7 +3046,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CEC 2026",
@@ -2751,7 +3056,8 @@ const conferences = [
         "desc": "IEEE Congress on Evolutionary Computation",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCNN 2026",
@@ -2760,7 +3066,8 @@ const conferences = [
         "desc": "International Joint Conference on Neural Networks",
         "location": "Maastricht, Netherlands",
         "landmark": "",
-        "link": "https://attend.ieee.org/wcci-2026/"
+        "link": "https://attend.ieee.org/wcci-2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -2769,7 +3076,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2026",
@@ -2778,7 +3086,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Jeju, Korea",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2026.kdd.org/"
+        "link": "https://kdd2026.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "ACL 2026",
@@ -2787,7 +3096,8 @@ const conferences = [
         "desc": "Annual Meeting of the Association for Computational Linguistics",
         "location": "San Diego, USA",
         "landmark": "Balboa Park",
-        "link": "https://2026.aclweb.org/"
+        "link": "https://2026.aclweb.org/",
+        "acceptance_rates": "'25: 20.3% | '24: 22.1% | '23: 18.4%"
     },
     {
         "name": "COLT 2026",
@@ -2796,7 +3106,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "San Diego, United States",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2026/"
+        "link": "https://learningtheory.org/colt2026/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2805,7 +3116,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2814,7 +3126,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "SIGGRAPH 2026",
@@ -2823,7 +3136,8 @@ const conferences = [
         "desc": "Conference on Computer Graphics and Interactive Techniques",
         "location": "Los Angeles, United States",
         "landmark": "Convention Center",
-        "link": "https://s2026.siggraph.org/"
+        "link": "https://s2026.siggraph.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "CoNLL 2026",
@@ -2832,7 +3146,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "San Diego, USA",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "FG 2026",
@@ -2841,7 +3156,8 @@ const conferences = [
         "desc": "International Conference on Automatic Face and Gesture Recognition",
         "location": "Kyoto, Japan",
         "landmark": "",
-        "link": "https://fg2026.ieee-biometrics.org/"
+        "link": "https://fg2026.ieee-biometrics.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -2850,7 +3166,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "Interspeech 2026",
@@ -2859,7 +3176,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "RSS 2026",
@@ -2868,7 +3186,8 @@ const conferences = [
         "desc": "Robotics Science and Systems",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://roboticsconference.org"
+        "link": "https://roboticsconference.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2026",
@@ -2877,7 +3196,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -2886,7 +3206,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "SIGIR 2026",
@@ -2895,7 +3216,8 @@ const conferences = [
         "desc": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
         "location": "Melbourne, Australia",
         "landmark": "",
-        "link": "https://sigir2026.org/en-AU"
+        "link": "https://sigir2026.org/en-AU",
+        "acceptance_rates": "'22: 20.3% | '21: 21.0% | '20: 26.5%"
     },
     {
         "name": "SIGIR 2026",
@@ -2904,7 +3226,8 @@ const conferences = [
         "desc": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
         "location": "Melbourne, Australia",
         "landmark": "",
-        "link": "https://sigir2026.org/en-AU"
+        "link": "https://sigir2026.org/en-AU",
+        "acceptance_rates": "'22: 20.3% | '21: 21.0% | '20: 26.5%"
     },
     {
         "name": "ICML 2026",
@@ -2913,7 +3236,8 @@ const conferences = [
         "desc": "International Conference on Machine Learning",
         "location": "Seoul, South Korea",
         "landmark": "Convention Center",
-        "link": "https://icml.cc/Conferences/2026/CallForPapers"
+        "link": "https://icml.cc/Conferences/2026/CallForPapers",
+        "acceptance_rates": "'25: 26.9% | '24: 27.5% | '23: 27.9%"
     },
     {
         "name": "Interspeech 2026",
@@ -2922,7 +3246,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -2931,7 +3256,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "COLT 2026",
@@ -2940,7 +3266,8 @@ const conferences = [
         "desc": "Annual Conference on Learning Theory",
         "location": "San Diego, United States",
         "landmark": "Balboa Park",
-        "link": "https://learningtheory.org/colt2026/"
+        "link": "https://learningtheory.org/colt2026/",
+        "acceptance_rates": "'20: 30.9% | '19: 30.0% | '18: 27.2%"
     },
     {
         "name": "MICCAI 2026",
@@ -2949,7 +3276,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "MICCAI 2026",
@@ -2958,7 +3286,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "RLC 2026",
@@ -2967,7 +3296,8 @@ const conferences = [
         "desc": "Reinforcement Learning Conference",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://rl-conference.cc/"
+        "link": "https://rl-conference.cc/",
+        "acceptance_rates": ""
     },
     {
         "name": "RuleML+RR 2026",
@@ -2976,7 +3306,8 @@ const conferences = [
         "desc": "International Joint Conference on Rules and Reasoning",
         "location": "Vilnius, Lithuania",
         "landmark": "",
-        "link": "https://2026.declarativeai.net/events/ruleml-rr"
+        "link": "https://2026.declarativeai.net/events/ruleml-rr",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -2985,7 +3316,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "FAccT 2026",
@@ -2994,7 +3326,8 @@ const conferences = [
         "desc": "ACM Conference on Fairness, Accountability, and Transparency",
         "location": "Montreal, Canada",
         "landmark": "",
-        "link": "https://facctconference.org/2026/index.html"
+        "link": "https://facctconference.org/2026/index.html",
+        "acceptance_rates": ""
     },
     {
         "name": "CoNLL 2026",
@@ -3003,7 +3336,8 @@ const conferences = [
         "desc": "The SIGNLL Conference on Computational Natural Language Learning",
         "location": "San Diego, USA",
         "landmark": "",
-        "link": "https://conll.org/"
+        "link": "https://conll.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "MICCAI 2026",
@@ -3012,7 +3346,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECAI 2026",
@@ -3021,7 +3356,8 @@ const conferences = [
         "desc": "European Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -3030,7 +3366,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IJCAI 2026",
@@ -3039,7 +3376,8 @@ const conferences = [
         "desc": "International Joint Conference on Artificial Intelligence",
         "location": "Bremen, Germany",
         "landmark": "Oriental Pearl Tower",
-        "link": "https://2026.ijcai.org/"
+        "link": "https://2026.ijcai.org/",
+        "acceptance_rates": "'24: 15.0% | '23: 14.1% | '22: 14.9%"
     },
     {
         "name": "RuleML+RR 2026",
@@ -3048,7 +3386,8 @@ const conferences = [
         "desc": "International Joint Conference on Rules and Reasoning",
         "location": "Vilnius, Lithuania",
         "landmark": "",
-        "link": "https://2026.declarativeai.net/events/ruleml-rr"
+        "link": "https://2026.declarativeai.net/events/ruleml-rr",
+        "acceptance_rates": ""
     },
     {
         "name": "KDD 2026",
@@ -3057,7 +3396,8 @@ const conferences = [
         "desc": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "location": "Jeju, Korea",
         "landmark": "Seongsan Ilchulbong",
-        "link": "https://kdd2026.kdd.org/"
+        "link": "https://kdd2026.kdd.org/",
+        "acceptance_rates": "'23: 22.1% | '22: 15.0% | '20: 16.9%"
     },
     {
         "name": "EMNLP 2026",
@@ -3066,7 +3406,8 @@ const conferences = [
         "desc": "The annual Conference on Empirical Methods in Natural Language Processing",
         "location": "Budapest, Hungary",
         "landmark": "Parliament",
-        "link": "https://2026.emnlp.org/"
+        "link": "https://2026.emnlp.org/",
+        "acceptance_rates": "'25: 22.2% | '24: 23.1% | '23: 22.9%"
     },
     {
         "name": "SGP 2026",
@@ -3075,7 +3416,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICANN 2026",
@@ -3084,7 +3426,8 @@ const conferences = [
         "desc": "35th International Conference on Artificial Neural Networks",
         "location": "Padua, Italy",
         "landmark": "",
-        "link": "https://e-nns.org/icann2026/"
+        "link": "https://e-nns.org/icann2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDM 2026",
@@ -3093,7 +3436,8 @@ const conferences = [
         "desc": "International Conference on Data Mining",
         "location": "Shenyang, China",
         "landmark": "",
-        "link": "http://icdm2026.neu.edu.cn/"
+        "link": "http://icdm2026.neu.edu.cn/",
+        "acceptance_rates": "'21: 9.9% | '20: 9.8% | '19: 9.1%"
     },
     {
         "name": "SGP 2026",
@@ -3102,7 +3446,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "Interspeech 2026",
@@ -3111,7 +3456,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDM 2026",
@@ -3120,7 +3466,8 @@ const conferences = [
         "desc": "International Conference on Data Mining",
         "location": "Shenyang, China",
         "landmark": "",
-        "link": "http://icdm2026.neu.edu.cn/"
+        "link": "http://icdm2026.neu.edu.cn/",
+        "acceptance_rates": "'21: 9.9% | '20: 9.8% | '19: 9.1%"
     },
     {
         "name": "SGP 2026",
@@ -3129,7 +3476,8 @@ const conferences = [
         "desc": "Symposium on Geometry Processing",
         "location": "Bern, Switzerland",
         "landmark": "",
-        "link": "https://sgp26.org/"
+        "link": "https://sgp26.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ICDAR 2026",
@@ -3138,7 +3486,8 @@ const conferences = [
         "desc": "International Conference on Document Analysis and Recognition",
         "location": "Vienna, Austria",
         "landmark": "",
-        "link": "https://icdar2026.org/"
+        "link": "https://icdar2026.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2026",
@@ -3147,7 +3496,8 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Pittsburgh, USA",
         "landmark": "Tokyo Tower",
-        "link": "https://2026.ieee-iros.org/"
+        "link": "https://2026.ieee-iros.org/",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -3156,7 +3506,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "Interspeech 2026",
@@ -3165,7 +3516,8 @@ const conferences = [
         "desc": "",
         "location": "Sydney, Australia",
         "landmark": "",
-        "link": "https://interspeech2026.org"
+        "link": "https://interspeech2026.org",
+        "acceptance_rates": ""
     },
     {
         "name": "MICCAI 2026",
@@ -3174,7 +3526,8 @@ const conferences = [
         "desc": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
         "location": "Abu Dhabi, UAE",
         "landmark": "Sheikh Zayed Mosque",
-        "link": "https://conferences.miccai.org/2026/"
+        "link": "https://conferences.miccai.org/2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "RuleML+RR 2026",
@@ -3183,7 +3536,8 @@ const conferences = [
         "desc": "International Joint Conference on Rules and Reasoning",
         "location": "Vilnius, Lithuania",
         "landmark": "",
-        "link": "https://2026.declarativeai.net/events/ruleml-rr"
+        "link": "https://2026.declarativeai.net/events/ruleml-rr",
+        "acceptance_rates": ""
     },
     {
         "name": "ECCV 2026",
@@ -3192,7 +3546,8 @@ const conferences = [
         "desc": "European Conference on Computer Vision",
         "location": "Malm\u00f6, Sweden",
         "landmark": "Turning Torso",
-        "link": "https://eccv.ecva.net/Conferences/2026"
+        "link": "https://eccv.ecva.net/Conferences/2026",
+        "acceptance_rates": "'24: 27.9% | '20: 27.1% | '18: 31.8%"
     },
     {
         "name": "ICANN 2026",
@@ -3201,7 +3556,8 @@ const conferences = [
         "desc": "35th International Conference on Artificial Neural Networks",
         "location": "Padua, Italy",
         "landmark": "",
-        "link": "https://e-nns.org/icann2026/"
+        "link": "https://e-nns.org/icann2026/",
+        "acceptance_rates": ""
     },
     {
         "name": "IROS 2026",
@@ -3210,6 +3566,7 @@ const conferences = [
         "desc": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
         "location": "Pittsburgh, USA",
         "landmark": "Tokyo Tower",
-        "link": "https://2026.ieee-iros.org/"
+        "link": "https://2026.ieee-iros.org/",
+        "acceptance_rates": ""
     }
 ];

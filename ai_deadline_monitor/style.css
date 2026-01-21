@@ -273,3 +273,25 @@ main {
 .hero-link-btn:hover {
     opacity: 0.8;
 }
+
+/* Acceptance Rate */
+.acceptance-rate {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-top: 4px;
+    padding: 2px 6px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    display: inline-block;
+}
+.hero-acceptance {
+    margin-top: 10px;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    background: #eef1f5;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: table; /* shrinks to fit */
+}

@@ -27,7 +27,7 @@ class DeadlineMonitor(QMainWindow):
         super().__init__()
         
         # Window Setup
-        self.setWindowTitle("AI Conference Deadline Monitor v1.1")
+        self.setWindowTitle("AI Conference Deadline Monitor v1.2")
         self.setGeometry(100, 100, 1200, 800)
         
         # Setup Persistent Profile for LocalStorage

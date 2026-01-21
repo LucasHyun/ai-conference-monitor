@@ -34,6 +34,31 @@ ENRICHMENT_DB = {
 
 def fetch_conferences():
     conferences = []
+    # Create a map for acceptance rates
+    acceptance_rates = fetch_acceptance_rates()
+    
+    # Manual Override/Augment for 2024-2025 (since scraped repo might be lagging)
+    STATIC_RATES = {
+        "NeurIPS": {"25": "24.5%", "24": "25.8%"},
+        "ICML": {"25": "26.9%", "24": "27.5%"},
+        "ICLR": {"25": "32.1%", "24": "30.8%"},
+        "ACL": {"25": "20.3%", "24": "22.1%"}, # ACL 2024 (approx ~22%)
+        "EMNLP": {"25": "22.2%", "24": "23.1%"}, # EMNLP 2024 (~23%)
+        "ICCV": {"25": "24.2%"},
+        "ECCV": {"24": "27.9%"}, # Biennial
+        "CVPR": {"25": "22.1%", "24": "23.6%"},
+        "AAAI": {"25": "23.4%", "24": "23.75%"},
+        "IJCAI": {"24": "15.0%"} # Approx
+    }
+
+    # Merge Static into Scraped
+    for conf, rates in STATIC_RATES.items():
+        if conf not in acceptance_rates:
+            acceptance_rates[conf] = {}
+        for year, rate in rates.items():
+            # Overwrite or add
+            acceptance_rates[conf][year] = rate
+
     try:
         response = requests.get(GITHUB_API_URL)
         response.raise_for_status()
@@ -100,6 +125,19 @@ def fetch_conferences():
                     if not deadlines_list:
                         continue
 
+                    # Get historical acceptance rates (last 3 years)
+                    acc_rates_str = ""
+                    if enrich_key in acceptance_rates:
+                        rates = acceptance_rates[enrich_key]
+                        # Sort years descending
+                        sorted_years = sorted(rates.keys(), reverse=True)
+                        recent_years = sorted_years[:3]
+                        acc_list = []
+                        for y in recent_years:
+                            acc_list.append(f"'{y}: {rates[y]}")
+                        if acc_list:
+                            acc_rates_str = " | ".join(acc_list)
+
                     for outcome in deadlines_list:
                         deadline_str = outcome.get('date')
                         if not deadline_str:
@@ -120,7 +158,8 @@ def fetch_conferences():
                             "desc": desc,
                             "location": location,
                             "landmark": landmark,
-                            "link": item.get('link', '')
+                            "link": item.get('link', ''),
+                            "acceptance_rates": acc_rates_str
                         }
                         conferences.append(conf_obj)
 
@@ -132,6 +171,60 @@ def fetch_conferences():
         print(f"An unexpected error occurred: {e}")
     return conferences
 
+import re
+def fetch_acceptance_rates():
+    url = "https://raw.githubusercontent.com/lixin4ever/Conference-Acceptance-Rate/master/README.md"
+    rates_map = {} # {'CVPR': {24: '23.6%', 23: ...}}
+    try:
+        response = requests.get(url)
+        if response.status_code != 200:
+            return {}
+        
+        lines = response.text.split('\n')
+        # Regex to match: |CVPR'24 | 23.6% ...
+        # Handling variations like | CVPR '24 | ... or |CVPR'24|...
+        # Also handles NAACL-HLT
+        pattern = re.compile(r"\|\s*([A-Za-z0-9-]+)\s*'\s*(\d{2})\s*\|\s*([\d.]+%.*?)\s*\|")
+        
+        # simpler pattern for the rate part: just get the percentage
+        # Or sometimes format is | Conference | Long Paper | Short Paper |
+        # We generally want the first percentage we see if there are multiple columns?
+        # The robust way is to just grab the cell content.
+        
+        for line in lines:
+            line = line.strip()
+            if not line.startswith('|'):
+                continue
+            
+            # Simple split by |
+            parts = [p.strip() for p in line.split('|') if p.strip()]
+            if len(parts) < 2:
+                continue
+                
+            conf_year_cell = parts[0] # e.g. CVPR'24
+             # Parse '24 from CVPR'24
+            match = re.search(r"([A-Za-z0-9-]+)\s*'\s*(\d{2})", conf_year_cell)
+            if not match:
+                continue
+            
+            name = match.group(1).upper() # CVPR
+            year = match.group(2) # 24
+            
+            # Rate cell is parts[1]. Could be "23.6% (2719/11532)"
+            rate_cell = parts[1]
+            
+            # Extract just the percentage: 23.6%
+            rate_match = re.search(r"([\d.]+)%", rate_cell)
+            if rate_match:
+                rate_val = rate_match.group(1) + "%"
+                if name not in rates_map:
+                    rates_map[name] = {}
+                rates_map[name][year] = rate_val
+
+    except Exception as e:
+        print(f"Warning: Could not fetch acceptance rates: {e}")
+    
+    return rates_map
 
 def main():
     confs = fetch_conferences()
